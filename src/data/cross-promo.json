@@ -1,0 +1,28 @@
+{
+  "refs": {
+    "inked-onsen": {
+      "headline": "Welcome from Inked Onsen Japan",
+      "body": "Found a tattoo-friendly bath for the day? Here are places to sleep that follow the same rules, so you can bathe without worrying about ink.",
+      "backLabel": "Back to Inked Onsen",
+      "backUrl": "https://inked-onsen.japan-travel-lab.workers.dev/"
+    },
+    "hakuba-snow": {
+      "headline": "Welcome from Hakuba Snow Compass",
+      "body": "After a day on the slopes, a hot bath matters. We've opened the Hakuba list: private onsen is the dependable route if you have tattoos.",
+      "backLabel": "Back to Hakuba Snow Compass",
+      "backUrl": "https://hakuba-snow-compass.pages.dev/",
+      "defaultCity": "hakuba"
+    },
+    "gachapon": {
+      "headline": "Welcome from Gachapon Finder",
+      "body": "Planning a Japan trip around the capsule-toy hunt? Pick a base with a bath that welcomes tattoos.",
+      "backLabel": "Back to Gachapon Finder",
+      "backUrl": "https://gachapon-finder.japan-travel-lab.workers.dev/"
+    }
+  },
+  "outbound": [
+    { "id": "inked-onsen", "title": "Just want a day-trip bath?", "body": "Browse onsen, sento and private baths that accept tattoos.", "cta": "Open Inked Onsen", "url": "https://inked-onsen.japan-travel-lab.workers.dev/" },
+    { "id": "hakuba-snow", "title": "Skiing in Hakuba?", "body": "Snow, lifts and area planning for Hakuba.", "cta": "Open Hakuba Snow Compass", "url": "https://hakuba-snow-compass.pages.dev/" }
+  ],
+  "refParam": "tattoo-stays"
+}

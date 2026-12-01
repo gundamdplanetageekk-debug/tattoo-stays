@@ -1,0 +1,52 @@
+{
+  "siteName": "Tattoo-Friendly Stays & Saunas Japan",
+  "shortName": "Tattoo Stays Japan",
+  "siteUrl": "https://tattoo-stays.japan-travel-lab.workers.dev",
+  "tagline": "Capsule hotels, saunas and onsen stays in Japan that welcome tattoos — or tell you exactly how.",
+  "description": "Compare tattoo-friendly capsule hotels, sauna hotels and onsen stays in Tokyo, Osaka, Kyoto, Yokohama, Hakuba, Fukuoka and Sapporo. Each listing shows its tattoo policy tier: fully welcome, sticker cover, private bath only, or a tattoo-friendly sento nearby.",
+  "dataReviewed": "2026-12-01",
+  "dataReviewedLabel": "December 1, 2026",
+  "disclaimer": "Tattoo policies change without notice and can differ by branch, bath area, gender-side and staff. Listings here are compiled from public sources and are not a guarantee. Always confirm with the property before booking, and follow staff instructions on arrival. We may earn a commission when you book through our links, at no extra cost to you.",
+  "network": [
+    { "id": "inked-onsen", "name": "Inked Onsen Japan", "url": "https://inked-onsen.japan-travel-lab.workers.dev/", "blurb": "Day-trip onsen, sento and private baths that accept tattoos." },
+    { "id": "hakuba-snow", "name": "Hakuba Snow Compass", "url": "https://hakuba-snow-compass.pages.dev/", "blurb": "Ski and snow planning for Hakuba." },
+    { "id": "gachapon", "name": "Gachapon Finder", "url": "https://gachapon-finder.japan-travel-lab.workers.dev/", "blurb": "Find capsule-toy (gachapon) shops across Japan." }
+  ],
+  "tiers": {
+    "friendly": { "label": "Tattoos welcome", "short": "Welcome", "description": "Public baths or the main spa area reported as open to guests with tattoos, no cover-up needed.", "color": "emerald" },
+    "sticker": { "label": "Cover with sticker", "short": "Sticker", "description": "Tattoos are allowed only if fully covered with a sticker or patch. Size limits usually apply.", "color": "amber" },
+    "private": { "label": "Private bath only", "short": "Private", "description": "Public baths are off-limits, but a private bath or a room with its own bath can be used.", "color": "sky" },
+    "nearby": { "label": "Friendly sento nearby", "short": "Nearby", "description": "The property itself has no tattoo-friendly bath, but a tattoo-friendly sento or onsen is a short trip away.", "color": "violet" }
+  },
+  "confidence": {
+    "official": "Policy stated on the property's own page",
+    "reported": "Reported by travel guides or booking sites — confirm with the property",
+    "dated": "Older report — policy may have changed, confirm before booking"
+  },
+  "ui": {
+    "finderTitle": "Find a tattoo-friendly stay",
+    "cityLabel": "City",
+    "allCities": "All cities",
+    "tierLabel": "Tattoo policy",
+    "priceLabel": "Price band",
+    "featuresLabel": "Facilities",
+    "reset": "Reset filters",
+    "results": "stays",
+    "noResults": "No verified stays match these filters yet. Try another city or policy tier — we add and re-check listings every week.",
+    "officialLink": "Policy source",
+    "bookOn": "Check rates on",
+    "confirmNote": "Confirm the tattoo policy with the property before booking.",
+    "priceNote": "Price band is a rough guide only: $ = capsule/budget, $$ = mid-range, $$$ = resort.",
+    "stickerGuideTitle": "Staying somewhere that allows covered tattoos?",
+    "sisterTitle": "More from Japan Travel Lab",
+    "reviewedBadge": "Data reviewed"
+  },
+  "features": {
+    "capsule": "Capsule / cabin",
+    "sauna": "Sauna",
+    "onsen": "Hot spring (onsen)",
+    "public-bath": "Large public bath",
+    "open-air": "Open-air bath",
+    "private-bath": "Private bath"
+  }
+}

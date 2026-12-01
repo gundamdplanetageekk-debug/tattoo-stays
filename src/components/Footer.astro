@@ -1,0 +1,15 @@
+---
+import meta from '../data/meta.json';
+import promo from '../data/cross-promo.json';
+const withRef = (u: string) => `${u}${u.includes('?') ? '&' : '?'}ref=${promo.refParam}`;
+---
+<footer class="mt-16 bg-ink text-white/80">
+  <div class="mx-auto max-w-5xl px-4 py-10 text-sm">
+    <p class="max-w-3xl leading-relaxed">{meta.disclaimer}</p>
+    <p class="mt-6 font-semibold text-white">Japan Travel Lab network</p>
+    <ul class="mt-2 grid gap-1 sm:grid-cols-3">
+      {meta.network.map((n) => <li><a class="underline underline-offset-4 hover:text-white" href={withRef(n.url)}>{n.name}</a> — <span class="text-white/60">{n.blurb}</span></li>)}
+    </ul>
+    <p class="mt-6 text-white/50">© {new Date().getFullYear()} {meta.siteName}. Not affiliated with any listed property.</p>
+  </div>
+</footer>

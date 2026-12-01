@@ -1,0 +1,9 @@
+[
+  { "id": "tokyo", "name": "Tokyo", "blurb": "Huge choice of tattoo-friendly sento, and capsule hotels with a clear policy.", "badge": null },
+  { "id": "osaka", "name": "Osaka", "blurb": "Many hotels with rooftop spa baths; check each — some capsule saunas refuse tattoos.", "badge": null },
+  { "id": "kyoto", "name": "Kyoto", "blurb": "Neighborhood sento culture and a few capsule and onsen options that welcome ink.", "badge": null },
+  { "id": "yokohama", "name": "Yokohama", "blurb": "Spa complexes with sticker rules and hotels with private baths.", "badge": "GREEN×EXPO 2027" },
+  { "id": "hakuba", "name": "Hakuba / Nagano", "blurb": "Ski-town stays — private onsen is the safe route in most lodges.", "badge": "Ski season" },
+  { "id": "fukuoka", "name": "Fukuoka", "blurb": "Many hotel large baths ban tattoos. We list only confirmed stays — check back weekly.", "badge": null },
+  { "id": "sapporo", "name": "Sapporo / Hokkaido", "blurb": "Susukino capsule hotels often refuse tattoos; Noboribetsu has onsen stays that accept them.", "badge": null }
+]

@@ -1,0 +1,15 @@
+---
+import meta from '../data/meta.json';
+import promo from '../data/cross-promo.json';
+const ref = promo.refParam;
+const withRef = (u: string) => `${u}${u.includes('?') ? '&' : '?'}ref=${ref}`;
+---
+<header class="bg-ink text-white">
+  <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+    <a href="/" class="text-lg font-bold tracking-tight">{meta.shortName}</a>
+    <nav aria-label="Japan Travel Lab network" class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-white/80">
+      {meta.network.map((n) => <a class="hover:text-white underline-offset-4 hover:underline" href={withRef(n.url)}>{n.name}</a>)}
+    </nav>
+    <span class="rounded-full bg-white/10 px-3 py-1 text-xs">{meta.ui.reviewedBadge}: {meta.dataReviewedLabel}</span>
+  </div>
+</header>

@@ -1,0 +1,19 @@
+---
+import meta from '../data/meta.json';
+import { stickerUrl } from '../utils/affiliate';
+---
+<section class="rounded-2xl border border-amber-200 bg-amber-50 p-6" aria-labelledby="sticker-h">
+  <h2 id="sticker-h" class="text-xl font-bold">{meta.ui.stickerGuideTitle}</h2>
+  <p class="mt-2 max-w-2xl text-sm leading-relaxed">
+    Where tattoos are allowed once covered, staff expect a waterproof, skin-toned patch. Buy before you travel, pick a size larger than your tattoo,
+    and pack spares because patches can peel off in hot water. Facilities may limit the size or number of tattoos they will accept, so check the policy first.
+  </p>
+  <ul class="mt-3 list-disc pl-5 text-sm">
+    <li>Choose waterproof, skin-tone patches rated for baths</li>
+    <li>Apply to dry skin before you get to the bath</li>
+    <li>Carry a few extras and a small bag for used patches</li>
+  </ul>
+  <a href={stickerUrl()} rel="sponsored noopener" target="_blank"
+     class="mt-4 inline-block rounded-lg bg-kaki px-4 py-2 text-sm font-semibold text-white hover:opacity-90">Browse cover stickers on Amazon</a>
+  <p class="mt-2 text-xs text-ink/60">Affiliate link: we may earn a commission at no extra cost to you.</p>
+</section>

@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import StickerGuide from '../components/StickerGuide.astro';
+import SisterSitesSection from '../components/SisterSitesSection.astro';
+import ReferralBanner from '../components/ReferralBanner';
+import StayFinder from '../components/StayFinder';
+import meta from '../data/meta.json';
+import stays from '../data/stays.json';
+import cities from '../data/cities.json';
+import faq from '../data/faq.json';
+import promo from '../data/cross-promo.json';
+import restrictive from '../data/restrictive.json';
+import type { Stay } from '../utils/types';
+
+const allStays = stays as Stay[];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'WebSite', name: meta.siteName, url: meta.siteUrl, description: meta.description,
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'ItemList', name: 'Tattoo-friendly stays in Japan',
+    itemListElement: allStays.map((s, i) => ({
+      '@type': 'ListItem', position: i + 1, name: s.name, url: `${meta.siteUrl}/#${s.id}`,
+    })),
+  },
+];
+---
+<Base title={`${meta.siteName} — Capsule Hotels, Saunas & Onsen Stays`} jsonLd={jsonLd}>
+  <ReferralBanner client:load refs={promo.refs} />
+  <Header />
+  <main class="mx-auto max-w-5xl space-y-14 px-4 py-10">
+    <section>
+      <h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">{meta.siteName}</h1>
+      <p class="mt-3 max-w-2xl text-lg text-ink/80">{meta.tagline}</p>
+      <p class="mt-3 max-w-2xl rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm">{meta.disclaimer}</p>
+      <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {Object.values(meta.tiers).map((t) => (
+          <li class="rounded-xl border border-black/10 bg-white p-3 text-sm"><strong>{t.label}</strong><br /><span class="text-ink/70">{t.description}</span></li>
+        ))}
+      </ul>
+    </section>
+
+    <StayFinder client:load stays={allStays} cities={cities} tiers={meta.tiers} features={meta.features}
+                confidence={meta.confidence} ui={meta.ui} promo={promo} />
+
+    <StickerGuide />
+
+    <section aria-labelledby="restrictive-h">
+      <h2 id="restrictive-h" class="text-xl font-bold">Double-check before booking these</h2>
+      <p class="mt-2 max-w-2xl text-sm text-ink/70">Popular capsule and sauna hotels where public sources say tattoos are refused or restricted. Policies change, so confirm with the property.</p>
+      <ul class="mt-4 space-y-2 text-sm">
+        {restrictive.map((r) => (
+          <li class="rounded-lg border border-black/10 bg-white p-3">
+            <strong>{r.name}</strong> <span class="text-ink/60">({r.city})</span> — {r.note}
+            <a class="ml-1 underline underline-offset-2" href={r.sourceUrl} target="_blank" rel="noopener noreferrer">Source</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="faq-h">
+      <h2 id="faq-h" class="text-xl font-bold">Tattoos at Japanese hotel baths: FAQ</h2>
+      <div class="mt-4 divide-y divide-black/10 rounded-2xl border border-black/10 bg-white">
+        {faq.map((f) => (
+          <details class="group p-4">
+            <summary class="cursor-pointer font-semibold">{f.q}</summary>
+            <p class="mt-2 text-sm leading-relaxed text-ink/80">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <SisterSitesSection />
+  </main>
+  <Footer />
+</Base>

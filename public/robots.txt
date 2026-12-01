@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tattoo-stays.japan-travel-lab.workers.dev/sitemap.xml

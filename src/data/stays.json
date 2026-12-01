@@ -1,0 +1,227 @@
+[
+  {
+    "id": "anshin-oyado-kyoto",
+    "name": "Anshin Oyado Premier Kyoto Shijo Karasuma",
+    "city": "kyoto",
+    "area": "Shijo-Karasuma",
+    "type": "capsule",
+    "tier": "friendly",
+    "priceBand": "$",
+    "features": [
+      "capsule",
+      "public-bath"
+    ],
+    "notes": "Capsule hotel by Sanza Co. The operator announced that guests with tattoos are accepted at all of its locations.",
+    "officialUrl": "https://www.anshin-oyado.jp/kyoto/",
+    "policyUrl": "https://www.eglobaltravelmedia.com.au/luxury-hotel-anshin-oyado-for-the-true-hot-spring-experience/",
+    "policyLabel": "eGlobal Travel Media report on Sanza's policy",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "anshin-oyado-ogikubo",
+    "name": "Anshin Oyado Premier Ogikubo",
+    "city": "tokyo",
+    "area": "Ogikubo",
+    "type": "capsule",
+    "tier": "friendly",
+    "priceBand": "$",
+    "features": [
+      "capsule",
+      "public-bath"
+    ],
+    "notes": "Opened in 2016 as a tattoo-friendly capsule hotel and bar in west Tokyo. Only an older report was found, so confirm it still applies.",
+    "officialUrl": null,
+    "policyUrl": "https://www.city-cost.com/blogs/City-Cost/MnB4M",
+    "policyLabel": "City-Cost article (2016)",
+    "confidence": "dated",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "hotel-cen-mannenyu",
+    "name": "Hotel Cen (near Mannen-yu sento)",
+    "city": "tokyo",
+    "area": "Near Mannen-yu",
+    "type": "hotel",
+    "tier": "nearby",
+    "priceBand": "$$",
+    "features": [],
+    "notes": "A travel guide recommends this hotel as a base near Mannen-yu, a tattoo-friendly sento that stays open late. The hotel itself is not listed as having a bath.",
+    "officialUrl": null,
+    "policyUrl": "https://hotels.flytap.com/articles/5-tattoo-friendly-onsens-in-and-around-tokyo.en-gb.html?aid=304142",
+    "policyLabel": "Tattoo-friendly onsens in and around Tokyo (guide)",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "candeo-osaka-shinsaibashi",
+    "name": "Candeo Hotels Osaka Shinsaibashi",
+    "city": "osaka",
+    "area": "Shinsaibashi",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath"
+    ],
+    "notes": "Hotel with a rooftop SkySpa that a traveler guide describes as tattoo-friendly.",
+    "officialUrl": null,
+    "policyUrl": "https://rexby.com/YamaTrips.Japan/ttd/jcN6iUASSryVe1moY4sn3w",
+    "policyLabel": "Rexby traveler guide",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "candeo-osaka-tower",
+    "name": "Candeo Hotels Osaka The Tower",
+    "city": "osaka",
+    "area": "Osaka city",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air"
+    ],
+    "notes": "SkySpa with an open-air bath and a city view, described as tattoo-friendly in a traveler guide.",
+    "officialUrl": null,
+    "policyUrl": "https://rexby.com/YamaTrips.Japan/ttd/QwGYexuwRQSuKW8qyEBjyw",
+    "policyLabel": "Rexby traveler guide",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "kabin-kyoto-umeyu",
+    "name": "KABIN Kyoto (near Umeyu sento)",
+    "city": "kyoto",
+    "area": "Near Umeyu",
+    "type": "capsule",
+    "tier": "nearby",
+    "priceBand": "$",
+    "features": [
+      "capsule"
+    ],
+    "notes": "The hotel's own guide says Umeyu, a tattoo-friendly sento, is a short walk away.",
+    "officialUrl": "https://www.kabinhotel.com/",
+    "policyUrl": "https://www.kabinhotel.com/articles/kyotos-top-ryokans-with-hot-springs-for-tattooed-people",
+    "policyLabel": "KABIN Hotel guide to tattoo-friendly baths in Kyoto",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "kurama-onsen",
+    "name": "Kurama Onsen",
+    "city": "kyoto",
+    "area": "Kurama, north of Kyoto",
+    "type": "resort",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "onsen",
+      "open-air",
+      "public-bath"
+    ],
+    "notes": "Hot spring with a hotel and restaurant at the foot of Mount Kurama, also open to day visitors. Listed as tattoo-friendly in a Kyoto bathing guide.",
+    "officialUrl": null,
+    "policyUrl": "https://www.snowmonkeyresorts.com/?p=411490",
+    "policyLabel": "Snow Monkey Resorts Kyoto bathing guide",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "manyo-club-minato-mirai",
+    "name": "Manyo Club Yokohama Minato Mirai",
+    "city": "yokohama",
+    "area": "Minato Mirai",
+    "type": "spa",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "onsen",
+      "sauna",
+      "open-air",
+      "private-bath"
+    ],
+    "notes": "Large spa with open-air baths, saunas and family baths. Entry with tattoos is reported only when they are fully covered by the facility's own cover stickers.",
+    "officialUrl": null,
+    "policyUrl": "https://japanese-onsen.com/?p=39243",
+    "policyLabel": "Japanese-onsen.com listing",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "dormy-inn-yokohama",
+    "name": "Dormy Inn Yokohama (private bath)",
+    "city": "yokohama",
+    "area": "Yokohama",
+    "type": "hotel",
+    "tier": "private",
+    "priceBand": "$$",
+    "features": [
+      "private-bath"
+    ],
+    "notes": "Official FAQ: guests with tattoos cannot use the bathing facilities, including the spa and sauna, but the private bath on B1F can be used.",
+    "officialUrl": "https://global.dormy-hotels.com/gc-yokohama/faqs",
+    "policyUrl": "https://global.dormy-hotels.com/gc-yokohama/faqs",
+    "policyLabel": "Dormy Inn official FAQ",
+    "confidence": "official",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "sierra-resort-hakuba",
+    "name": "Sierra Resort Hotel Hakuba",
+    "city": "hakuba",
+    "area": "Northern Hakuba",
+    "type": "resort",
+    "tier": "private",
+    "priceBand": "$$$",
+    "features": [
+      "onsen",
+      "private-bath"
+    ],
+    "notes": "Tattoos are okay in the private onsen rooms but not in the public onsen, per a Hakuba private-onsen guide. Several private bath themes are available.",
+    "officialUrl": "https://sierrahakuba.jp/",
+    "policyUrl": "https://www.sakuramobile.jp/blog/japan-travel-guide/private-onsen-in-hakuba/",
+    "policyLabel": "Sakura Mobile Hakuba private-onsen guide",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "hotel-24sweets-hakuba",
+    "name": "HOTEL 24sweets HAKUBA",
+    "city": "hakuba",
+    "area": "Hakuba",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "onsen"
+    ],
+    "notes": "Onsen fed by Hakuba Happo Onsen water. A listing states guests with tattoos can use the onsen without restriction.",
+    "officialUrl": null,
+    "policyUrl": "https://japanese-onsen.com/fil/ryokans/hotel-24-sweets-hakuba/",
+    "policyLabel": "Japanese-onsen.com listing",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "noboribetsu-grand-hotel",
+    "name": "Noboribetsu Grand Hotel",
+    "city": "sapporo",
+    "area": "Noboribetsu Onsen, Hokkaido",
+    "type": "resort",
+    "tier": "friendly",
+    "priceBand": "$$$",
+    "features": [
+      "onsen",
+      "sauna",
+      "open-air"
+    ],
+    "notes": "Onsen resort with a sky-high spa and saunas, included in a Tattoo-Friendly Onsen & Sauna feature. Noboribetsu is outside Sapporo city, so plan transport.",
+    "officialUrl": null,
+    "policyUrl": "https://samurai-sauna-magazine.com/en/features/tattoo-friendly",
+    "policyLabel": "Samurai Sauna Magazine tattoo-friendly feature",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-01"
+  }
+]

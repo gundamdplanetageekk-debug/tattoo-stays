@@ -1,0 +1,17 @@
+---
+import meta from '../data/meta.json';
+import promo from '../data/cross-promo.json';
+const withRef = (u: string) => `${u}${u.includes('?') ? '&' : '?'}ref=${promo.refParam}`;
+---
+<section aria-labelledby="sister-h">
+  <h2 id="sister-h" class="text-xl font-bold">{meta.ui.sisterTitle}</h2>
+  <div class="mt-4 grid gap-4 sm:grid-cols-2">
+    {promo.outbound.map((o) => (
+      <a href={withRef(o.url)} class="block rounded-2xl border border-black/10 bg-white p-5 transition hover:shadow-md">
+        <h3 class="font-semibold">{o.title}</h3>
+        <p class="mt-1 text-sm text-ink/70">{o.body}</p>
+        <span class="mt-3 inline-block text-sm font-semibold text-kaki">{o.cta} →</span>
+      </a>
+    ))}
+  </div>
+</section>
