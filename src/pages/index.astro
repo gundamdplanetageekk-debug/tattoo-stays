@@ -4,6 +4,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import StickerGuide from '../components/StickerGuide.astro';
 import SisterSitesSection from '../components/SisterSitesSection.astro';
+import HeroIllustration from '../components/HeroIllustration.astro';
+import TierIcon from '../components/TierIcon.astro';
 import ReferralBanner from '../components/ReferralBanner';
 import StayFinder from '../components/StayFinder';
 import meta from '../data/meta.json';
@@ -16,6 +18,8 @@ import guides from '../data/guides.json';
 import type { Stay } from '../utils/types';
 
 const allStays = stays as Stay[];
+const tierBorder: Record<string, string> = { emerald: 'border-emerald-400', amber: 'border-amber-400', sky: 'border-sky-400', violet: 'border-violet-400' };
+const tierIconBg: Record<string, string> = { emerald: 'bg-emerald-100 text-emerald-700', amber: 'bg-amber-100 text-amber-700', sky: 'bg-sky-100 text-sky-700', violet: 'bg-violet-100 text-violet-700' };
 const jsonLd = [
   {
     '@context': 'https://schema.org', '@type': 'WebSite', name: meta.siteName, url: meta.siteUrl, description: meta.description,
@@ -36,15 +40,32 @@ const jsonLd = [
   <ReferralBanner client:load refs={promo.refs} />
   <Header />
   <main class="mx-auto max-w-5xl space-y-14 px-4 py-10">
-    <section>
-      <h1 class="text-3xl font-extrabold leading-tight sm:text-4xl">{meta.siteName}</h1>
-      <p class="mt-3 max-w-2xl text-lg text-ink/80">{meta.tagline}</p>
-      <p class="mt-3 max-w-2xl rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm">{meta.disclaimer}</p>
-      <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {Object.values(meta.tiers).map((t) => (
-          <li class="rounded-xl border border-black/10 bg-white p-3 text-sm"><strong>{t.label}</strong><br /><span class="text-ink/70">{t.description}</span></li>
+    <section class="overflow-hidden rounded-3xl bg-ink text-white shadow-lg">
+      <div class="grid items-center gap-6 p-6 sm:p-10 md:grid-cols-2">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest text-amber-300">Japan Travel Lab</p>
+          <h1 class="mt-2 text-3xl font-extrabold leading-tight sm:text-4xl">{meta.siteName}</h1>
+          <p class="mt-4 text-lg text-white/80">{meta.tagline}</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#finder" class="rounded-xl bg-kaki px-5 py-3 font-semibold text-white hover:opacity-90">Find a stay</a>
+            <a href="/guides/ask-hotel-about-tattoos/" class="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:bg-white/10">Ask a hotel (EN/JA template)</a>
+          </div>
+        </div>
+        <HeroIllustration />
+      </div>
+    </section>
+
+    <section aria-label="Tattoo policy tiers">
+      <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {Object.entries(meta.tiers).map(([id, t]) => (
+          <li class={`rounded-2xl border-t-4 bg-white p-4 text-sm shadow-sm ${tierBorder[t.color]}`}>
+            <span class={`inline-flex h-10 w-10 items-center justify-center rounded-full ${tierIconBg[t.color]}`}><TierIcon tier={id} /></span>
+            <p class="mt-3 font-bold">{t.label}</p>
+            <p class="mt-1 text-ink/70">{t.description}</p>
+          </li>
         ))}
       </ul>
+      <p class="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-ink/80">{meta.disclaimer}</p>
     </section>
 
     <StayFinder client:load stays={allStays} cities={cities} tiers={meta.tiers} features={meta.features}
