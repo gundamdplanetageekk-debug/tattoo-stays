@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import meta from '../../data/meta.json';
+import guides from '../../data/guides.json';
+
+export function getStaticPaths() {
+  return guides.map((g) => ({ params: { slug: g.slug }, props: { guide: g } }));
+}
+const { guide } = Astro.props;
+const path = `/guides/${guide.slug}/`;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: guide.h1, description: guide.meta, mainEntityOfPage: meta.siteUrl + path,
+    dateModified: meta.dataReviewed, author: { '@type': 'Organization', name: meta.siteName } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: guide.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={`${guide.title} | ${meta.shortName}`} description={guide.meta} path={path} jsonLd={jsonLd}>
+  <Header />
+  <main class="mx-auto max-w-3xl space-y-8 px-4 py-10">
+    <nav class="text-sm text-ink/60"><a class="underline" href="/">Home</a> › Guides</nav>
+    <h1 class="text-3xl font-extrabold leading-tight">{guide.h1}</h1>
+    <p class="text-lg text-ink/80">{guide.lead}</p>
+    {guide.sections.map((s) => (
+      <section>
+        <h2 class="text-xl font-bold">{s.h2}</h2>
+        {s.paragraphs.map((p) => <p class="mt-2 leading-relaxed">{p}</p>)}
+        {s.template && <pre class="mt-3 whitespace-pre-wrap rounded-xl bg-ink p-4 text-sm text-white">{s.template}</pre>}
+      </section>
+    ))}
+    <section>
+      <h2 class="text-xl font-bold">FAQ</h2>
+      <div class="mt-3 divide-y divide-black/10 rounded-2xl border border-black/10 bg-white">
+        {guide.faq.map((f) => <details class="p-4"><summary class="cursor-pointer font-semibold">{f.q}</summary><p class="mt-2 text-sm text-ink/80">{f.a}</p></details>)}
+      </div>
+    </section>
+    <p><a class="font-semibold text-kaki underline underline-offset-4" href="/#finder">Find a tattoo-friendly stay →</a></p>
+  </main>
+  <Footer />
+</Base>

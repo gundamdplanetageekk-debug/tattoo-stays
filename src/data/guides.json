@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "ask-hotel-about-tattoos",
+    "title": "How to Ask a Japanese Hotel About Tattoos (Email Template in English and Japanese)",
+    "h1": "How to ask a Japanese hotel about tattoos before you book",
+    "meta": "Copy-and-paste email templates in English and Japanese to ask a hotel, capsule hotel or onsen whether tattoos are allowed in the baths and sauna.",
+    "lead": "Tattoo policies at hotel baths are set by each property and can change. The most reliable way to be sure is to ask before you book. Here is what to ask and a short message you can copy.",
+    "sections": [
+      {
+        "h2": "What to ask",
+        "paragraphs": [
+          "Ask about the specific bath you want to use, not just \"the hotel\". Large public baths, saunas, rooftop spas and private baths often have different rules.",
+          "Tell them the size and location of your tattoos. If covering is an option, ask for the size limit and whether the hotel provides stickers or you must bring your own.",
+          "Ask whether a private bath or a room with its own bath is available, since that avoids the question for most guests."
+        ]
+      },
+      {
+        "h2": "Message in English",
+        "paragraphs": [
+          "Many hotels reply in English. Keep the message short and specific."
+        ],
+        "template": "Hello,\n\nI am planning to stay at your hotel on [date]. I have tattoos on [location], about [size]. Could you tell me whether I can use the public bath / sauna? If tattoos must be covered, what are the size rules, and do you provide stickers? If you have a private bath or a room with its own bath, please let me know whether I can use it.\n\nThank you very much."
+      },
+      {
+        "h2": "Message in Japanese",
+        "paragraphs": [
+          "If the hotel's website is in Japanese only, this version is polite and easy to understand. Fill in the brackets."
+        ],
+        "template": "お世話になっております。\n[日付]に宿泊を検討しております。\n[場所]に[大きさ]ほどのタトゥー（刺青）がありますが、大浴場・サウナを利用できますか。\nシールなどで隠せば利用できる場合は、大きさの条件と、シールをご用意いただけるか教えてください。\n貸切風呂や、客室にお風呂がある部屋があれば、その利用可否もあわせて教えていただけますと幸いです。\nよろしくお願いいたします。"
+      },
+      {
+        "h2": "Keep the answer",
+        "paragraphs": [
+          "Save the reply and show it at check-in if staff are unsure. If you cannot get an answer, choose a stay from our list with a private bath, or one marked as official."
+        ]
+      }
+    ],
+    "faq": [
+      { "q": "Should I mention tattoos when I book?", "a": "It is a good idea if you plan to use a shared bath or sauna. Policies differ by bath area, and staff may decide on the day, so having the answer in writing helps." },
+      { "q": "What if the hotel does not reply?", "a": "Choose a stay with a private bath or a room with its own bath, or one that states its tattoo policy on its own page." }
+    ]
+  }
+]

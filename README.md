@@ -17,3 +17,6 @@ npm run update-stays   # policy watcher (set ANTHROPIC_API_KEY for Claude sugges
 Weekly GitHub Action `auto-update.yml` runs the watcher and opens a PR. Enable
 Settings → Actions → "Allow GitHub Actions to create and approve pull requests".
 `siteUrl` in `src/data/meta.json` must match the deployed URL (also update `public/robots.txt`/`sitemap.xml`).
+
+## Weekly growth rule
+Scheduled runs verify listings, add new verified stays, and also ship one item from `docs/IDEAS.md` each week. Add new ideas to that file as you find them. Never invent facts; every claim needs a source.

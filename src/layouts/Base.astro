@@ -1,8 +1,8 @@
 ---
 import '../styles/global.css';
 import meta from '../data/meta.json';
-interface Props { title?: string; description?: string; path?: string; jsonLd?: object[] }
-const { title = meta.siteName, description = meta.description, path = '/', jsonLd = [] } = Astro.props;
+interface Props { title?: string; description?: string; path?: string; jsonLd?: object[]; noindex?: boolean }
+const { title = meta.siteName, description = meta.description, path = '/', jsonLd = [], noindex = false } = Astro.props;
 const canonical = new URL(path, meta.siteUrl).toString();
 ---
 <!doctype html>
@@ -13,6 +13,7 @@ const canonical = new URL(path, meta.siteUrl).toString();
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />

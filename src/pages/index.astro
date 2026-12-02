@@ -12,6 +12,7 @@ import cities from '../data/cities.json';
 import faq from '../data/faq.json';
 import promo from '../data/cross-promo.json';
 import restrictive from '../data/restrictive.json';
+import guides from '../data/guides.json';
 import type { Stay } from '../utils/types';
 
 const allStays = stays as Stay[];
@@ -50,6 +51,14 @@ const jsonLd = [
                 confidence={meta.confidence} ui={meta.ui} promo={promo} />
 
     <StickerGuide />
+
+    <section aria-labelledby="browse-h">
+      <h2 id="browse-h" class="text-xl font-bold">Browse by city and guide</h2>
+      <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+        {cities.filter((c) => allStays.some((s) => s.city === c.id)).map((c) => <li><a class="rounded-full border border-black/15 bg-white px-3 py-1.5 hover:bg-black/5" href={`/${c.id}/`}>{c.name}</a></li>)}
+        {guides.map((g) => <li><a class="rounded-full border border-kaki/40 bg-white px-3 py-1.5 text-kaki hover:bg-black/5" href={`/guides/${g.slug}/`}>{g.h1}</a></li>)}
+      </ul>
+    </section>
 
     <section aria-labelledby="restrictive-h">
       <h2 id="restrictive-h" class="text-xl font-bold">Double-check before booking these</h2>
