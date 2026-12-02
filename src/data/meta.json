@@ -1,16 +1,16 @@
 {
   "siteName": "Tattoo-Friendly Stays & Saunas Japan",
   "shortName": "Tattoo Stays Japan",
-  "siteUrl": "https://tattoo-stays.japan-travel-lab.workers.dev",
+  "siteUrl": "https://stays.japantravellabs.com",
   "tagline": "Capsule hotels, saunas and onsen stays in Japan that welcome tattoos — or tell you exactly how.",
   "description": "Compare tattoo-friendly capsule hotels, sauna hotels and onsen stays in Tokyo, Osaka, Kyoto, Yokohama, Hakuba, Fukuoka and Sapporo. Each listing shows its tattoo policy tier: fully welcome, sticker cover, private bath only, or a tattoo-friendly sento nearby.",
   "dataReviewed": "2026-12-01",
   "dataReviewedLabel": "December 1, 2026",
   "disclaimer": "Tattoo policies change without notice and can differ by branch, bath area, gender-side and staff. Listings here are compiled from public sources and are not a guarantee. Always confirm with the property before booking, and follow staff instructions on arrival. We may earn a commission when you book through our links, at no extra cost to you.",
   "network": [
-    { "id": "inked-onsen", "name": "Inked Onsen Japan", "url": "https://inked-onsen.japan-travel-lab.workers.dev/", "blurb": "Day-trip onsen, sento and private baths that accept tattoos." },
+    { "id": "inked-onsen", "name": "Inked Onsen Japan", "url": "https://onsen.japantravellabs.com/", "blurb": "Day-trip onsen, sento and private baths that accept tattoos." },
     { "id": "hakuba-snow", "name": "Hakuba Snow Compass", "url": "https://hakuba-snow-compass.pages.dev/", "blurb": "Ski and snow planning for Hakuba." },
-    { "id": "gachapon", "name": "Gachapon Finder", "url": "https://gachapon-finder.japan-travel-lab.workers.dev/", "blurb": "Find capsule-toy (gachapon) shops across Japan." }
+    { "id": "gachapon", "name": "Gachapon Finder", "url": "https://gacha.japantravellabs.com/", "blurb": "Find capsule-toy (gachapon) shops across Japan." }
   ],
   "tiers": {
     "friendly": { "label": "Tattoos welcome", "short": "Welcome", "description": "Public baths or the main spa area reported as open to guests with tattoos, no cover-up needed.", "color": "emerald" },
