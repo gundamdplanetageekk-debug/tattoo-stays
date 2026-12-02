@@ -3,10 +3,40 @@
   "cj": {
     "domain": "https://www.tkqlhce.com",
     "pid": "101948333",
-    "ads": { "agoda": "17374359", "booking": "" }
+    "ads": {
+      "agoda": "17374359",
+      "booking": ""
+    },
+    "bookingStatus": "pending"
   },
-  "rakuten": { "affiliateId": "" },
-  "klook": { "aid": "145406" },
-  "amazon": { "tag": "", "stickerQuery": "waterproof tattoo cover patch onsen" },
-  "labels": { "booking": "Booking.com", "agoda": "Agoda", "rakuten": "Rakuten Travel" }
+  "rakuten": {
+    "affiliateId": ""
+  },
+  "klook": {
+    "aid": "145406"
+  },
+  "amazon": {
+    "tag": "",
+    "stickerQuery": "waterproof tattoo cover patch onsen"
+  },
+  "labels": {
+    "booking": "Booking.com",
+    "agoda": "Agoda",
+    "rakuten": "Rakuten Travel"
+  },
+  "awin": {
+    "_note": "STATUS ONLY. Do NOT build or embed Awin links until the owner confirms approval and provides the links.",
+    "publisherId": "3174650",
+    "status": "pending",
+    "advertisers": {
+      "trip.com": {
+        "regions": [
+          "North America",
+          "EU",
+          "UK"
+        ],
+        "status": "pending"
+      }
+    }
+  }
 }
