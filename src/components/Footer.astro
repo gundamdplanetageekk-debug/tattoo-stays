@@ -10,6 +10,7 @@ const withRef = (u: string) => `${u}${u.includes('?') ? '&' : '?'}ref=${promo.re
     <ul class="mt-2 grid gap-1 sm:grid-cols-3">
       {meta.network.map((n) => <li><a class="underline underline-offset-4 hover:text-white" href={withRef(n.url)}>{n.name}</a> — <span class="text-white/60">{n.blurb}</span></li>)}
     </ul>
-    <p class="mt-6 text-white/50">© {new Date().getFullYear()} {meta.siteName}. Not affiliated with any listed property.</p>
+    <p class="mt-6 flex flex-wrap gap-x-5 gap-y-1"><a class="underline underline-offset-4 hover:text-white" href="/about/">About</a><a class="underline underline-offset-4 hover:text-white" href="/privacy/">Privacy Policy</a><a class="underline underline-offset-4 hover:text-white" href="/contact/">Contact</a></p>
+    <p class="mt-4 text-white/50">© {new Date().getFullYear()} {meta.siteName}. Not affiliated with any listed property.</p>
   </div>
 </footer>

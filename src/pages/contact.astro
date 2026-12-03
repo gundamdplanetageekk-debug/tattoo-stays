@@ -1,0 +1,11 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+---
+<LegalPage title="Contact" description="Contact Tattoo-Friendly Stays & Saunas Japan for corrections, policy updates or business inquiries." path="/contact/">
+  <p>Questions, corrections or updated tattoo policies are welcome. Please include the property name and, if you can, a link to its official policy.</p>
+  <p>Email: <a id="mail" href="#">(enable JavaScript to see the address)</a></p>
+  <p>We read every message but may not be able to reply to all of them. We cannot make bookings or contact hotels on your behalf.</p>
+  <script is:inline>
+    (function () { var a = ['contact.hakubasnow', 'gmail.com'].join('@'); var l = document.getElementById('mail'); l.href = 'mailto:' + a; l.textContent = a; })();
+  </script>
+</LegalPage>
