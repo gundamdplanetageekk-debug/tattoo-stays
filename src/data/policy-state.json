@@ -1,0 +1,42 @@
+{
+  "hotel-cen-mannenyu": {
+    "fingerprint": "e01a70dd31cee64c",
+    "checked": "2026-12-07",
+    "mentions": 12
+  },
+  "candeo-osaka-shinsaibashi": {
+    "fingerprint": "e3b0c44298fc1c14",
+    "checked": "2026-12-07",
+    "mentions": 0
+  },
+  "candeo-osaka-tower": {
+    "fingerprint": "e3b0c44298fc1c14",
+    "checked": "2026-12-07",
+    "mentions": 0
+  },
+  "kabin-kyoto-umeyu": {
+    "fingerprint": "a930f46404457ab5",
+    "checked": "2026-12-07",
+    "mentions": 12
+  },
+  "kurama-onsen": {
+    "fingerprint": "80b3f35a09e02a28",
+    "checked": "2026-12-07",
+    "mentions": 12
+  },
+  "dormy-inn-yokohama": {
+    "fingerprint": "a40e36ba1be4505a",
+    "checked": "2026-12-07",
+    "mentions": 3
+  },
+  "sierra-resort-hakuba": {
+    "fingerprint": "eabb527c2b768cae",
+    "checked": "2026-12-07",
+    "mentions": 12
+  },
+  "hotel-24sweets-hakuba": {
+    "fingerprint": "7dcf704fdef1b3b4",
+    "checked": "2026-12-07",
+    "mentions": 4
+  }
+}
