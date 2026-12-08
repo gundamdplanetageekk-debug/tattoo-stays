@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import StayCard from './StayCard';
-import type { City, CrossPromo, Stay, Tier, TierInfo, UiLabels } from '../utils/types';
+import type { City, CrossPromo, ExtraInfo, Stay, Tier, TierInfo, UiLabels } from '../utils/types';
 
 interface Props {
   stays: Stay[];
   cities: City[];
   tiers: Record<string, TierInfo>;
   features: Record<string, string>;
+  extras: Record<string, ExtraInfo>;
   confidence: Record<string, string>;
   ui: UiLabels;
   promo: CrossPromo;
@@ -16,11 +17,12 @@ const PRICES = ['$', '$$', '$$$'] as const;
 
 const csv = (v: string | null): string[] => (v ? v.split(',').filter(Boolean) : []);
 
-export default function StayFinder({ stays, cities, tiers, features, confidence, ui, promo }: Props) {
+export default function StayFinder({ stays, cities, tiers, features, extras, confidence, ui, promo }: Props) {
   const [city, setCity] = useState('all');
   const [tierSel, setTierSel] = useState<Tier[]>([]);
   const [priceSel, setPriceSel] = useState<string[]>([]);
   const [featSel, setFeatSel] = useState<string[]>([]);
+  const [extraSel, setExtraSel] = useState<string[]>([]);
   const [ready, setReady] = useState(false);
 
   // Initialise from URL: ?city=tokyo&tier=friendly,private&price=$&f=sauna&ref=hakuba-snow
@@ -32,6 +34,7 @@ export default function StayFinder({ stays, cities, tiers, features, confidence,
     setTierSel(csv(p.get('tier')).filter((t): t is Tier => t in tiers));
     setPriceSel(csv(p.get('price')).filter((x) => (PRICES as readonly string[]).includes(x)));
     setFeatSel(csv(p.get('f')).filter((f) => f in features));
+    setExtraSel(csv(p.get('x')).filter((x) => x in extras));
     setReady(true);
   }, []);
 
@@ -44,9 +47,10 @@ export default function StayFinder({ stays, cities, tiers, features, confidence,
     set('tier', tierSel.join(','));
     set('price', priceSel.join(','));
     set('f', featSel.join(','));
+    set('x', extraSel.join(','));
     const qs = p.toString();
     window.history.replaceState(null, '', `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`);
-  }, [city, tierSel, priceSel, featSel, ready]);
+  }, [city, tierSel, priceSel, featSel, extraSel, ready]);
 
   const cityName = (id: string) => cities.find((c) => c.id === id)?.name ?? id;
 
@@ -57,13 +61,15 @@ export default function StayFinder({ stays, cities, tiers, features, confidence,
           (city === 'all' || s.city === city) &&
           (tierSel.length === 0 || tierSel.includes(s.tier)) &&
           (priceSel.length === 0 || priceSel.includes(s.priceBand)) &&
-          featSel.every((f) => s.features.includes(f)),
+          featSel.every((f) => s.features.includes(f)) &&
+          extraSel.every((x) => Boolean(s.fit?.[x as 'piercing' | 'tall' | 'couple'])),
       ),
-    [stays, city, tierSel, priceSel, featSel],
+    [stays, city, tierSel, priceSel, featSel, extraSel],
   );
 
   const toggle = <T,>(list: T[], v: T): T[] => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
-  const reset = () => { setCity('all'); setTierSel([]); setPriceSel([]); setFeatSel([]); };
+  const reset = () => { setCity('all'); setTierSel([]); setPriceSel([]); setFeatSel([]); setExtraSel([]); };
+  const extraCount = (id: string) => stays.filter((s) => s.fit?.[id as 'piercing' | 'tall' | 'couple']).length;
   const activeCity = cities.find((c) => c.id === city);
 
   const chip = (on: boolean) =>
@@ -114,6 +120,21 @@ export default function StayFinder({ stays, cities, tiers, features, confidence,
           </div>
         </fieldset>
 
+        <details className="group rounded-xl border border-black/10 bg-ink/[0.03] p-3" open={extraSel.length > 0}>
+          <summary className="cursor-pointer text-sm font-semibold">
+            {ui.moreFilters}{extraSel.length > 0 && <span className="ml-2 rounded-full bg-ink px-2 py-0.5 text-xs text-white">{extraSel.length}</span>}
+          </summary>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {Object.entries(extras).map(([id, x]) => (
+              <button key={id} type="button" aria-pressed={extraSel.includes(id)} title={x.hint}
+                      onClick={() => setExtraSel(toggle(extraSel, id))} className={chip(extraSel.includes(id))}>
+                {x.label} <span className="opacity-60">({extraCount(id)})</span>
+              </button>
+            ))}
+          </div>
+          <p className="mt-2 text-xs text-ink/60">{ui.extrasNote}</p>
+        </details>
+
         <div className="flex items-center justify-between text-sm">
           <p aria-live="polite"><strong>{filtered.length}</strong> {ui.results}</p>
           <button type="button" onClick={reset} className="underline underline-offset-4">{ui.reset}</button>
@@ -129,12 +150,15 @@ export default function StayFinder({ stays, cities, tiers, features, confidence,
       )}
 
       {filtered.length === 0 ? (
-        <p className="mt-6 rounded-xl border border-dashed border-black/20 p-6 text-center text-ink/70">{ui.noResults}</p>
+        <p className="mt-6 rounded-xl border border-dashed border-black/20 p-6 text-center text-ink/70">
+          {extraSel.length > 0 ? ui.noResultsExtras : ui.noResults}{' '}
+          <a href="#ask" className="underline underline-offset-4">{ui.askCta}</a>
+        </p>
       ) : (
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {filtered.map((s) => (
             <StayCard key={s.id} stay={s} cityName={cityName(s.city)} tier={tiers[s.tier]}
-                      featureLabels={features} confidenceLabels={confidence} ui={ui} />
+                      featureLabels={features} extras={extras} confidenceLabels={confidence} ui={ui} />
           ))}
         </div>
       )}

@@ -18,3 +18,8 @@ Each weekly run: implement ONE item from "Backlog" (verified facts only), move i
 ## Done
 - 2026-12-02: city pages (/tokyo/ etc.), guide "ask a hotel about tattoos", dynamic sitemap.
 - 2026-12-08: guide "tattoo cover sticker rules compared" (/guides/tattoo-cover-sticker-rules/).
+
+## Extra Rules & Fit データの拡充（継続タスク）
+- `stays.json` の任意項目 `fit`（`piercing` / `tall` / `couple`）は、**出典URLがある事実だけ**を `{ "note": "...", "sourceUrl": "..." }` で入れる。未確認は書かない（タグなし＝未確認であって「不可」ではない）。
+- 現在の確認済み: Sierra Resort Hakuba（カップル・家族向け貸切風呂）のみ。次に探す: カプセル／キャビンの長さ（例: 2.1m）、LL・3L浴衣の用意、ピアス・ネイルの入浴規定、貸切風呂の対象（家族・カップル）。
+- 週次更新のたびに、既存施設から1〜2件ずつ公式ページで確認して `fit` を増やす。

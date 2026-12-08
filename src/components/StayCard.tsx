@@ -1,4 +1,4 @@
-import type { Stay, TierInfo, UiLabels } from '../utils/types';
+import type { ExtraInfo, Stay, TierInfo, UiLabels } from '../utils/types';
 import { bookingLinks } from '../utils/affiliate';
 
 const TIER_STYLE: Record<string, string> = {
@@ -13,11 +13,12 @@ interface Props {
   cityName: string;
   tier: TierInfo;
   featureLabels: Record<string, string>;
+  extras: Record<string, ExtraInfo>;
   confidenceLabels: Record<string, string>;
   ui: UiLabels;
 }
 
-export default function StayCard({ stay, cityName, tier, featureLabels, confidenceLabels, ui }: Props) {
+export default function StayCard({ stay, cityName, tier, featureLabels, extras, confidenceLabels, ui }: Props) {
   const links = bookingLinks(stay.name, cityName);
   return (
     <article id={stay.id} className="flex flex-col rounded-2xl border border-black/10 bg-white p-5 shadow-sm">
@@ -41,6 +42,20 @@ export default function StayCard({ stay, cityName, tier, featureLabels, confiden
             <li key={f} className="rounded bg-ink/5 px-2 py-0.5 text-xs">{featureLabels[f] ?? f}</li>
           ))}
         </ul>
+      )}
+
+      {stay.fit && Object.keys(stay.fit).length > 0 && (
+        <div className="mt-3 rounded-lg bg-ink/[0.04] p-2.5">
+          <p className="text-[11px] font-semibold uppercase tracking-wide text-ink/50">{ui.goodToKnow}</p>
+          <ul className="mt-1 space-y-1">
+            {Object.entries(stay.fit).map(([k, v]) => (
+              <li key={k} className="flex flex-wrap items-center gap-x-2 text-xs">
+                <span className="rounded-full bg-white px-2 py-0.5 ring-1 ring-black/10" title={extras[k]?.label}>{v.note}</span>
+                {v.sourceUrl && <a href={v.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-ink/60 underline underline-offset-2">Source</a>}
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
 
       <p className="mt-3 text-xs text-ink/60">

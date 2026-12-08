@@ -16,7 +16,12 @@ export interface Stay {
   policyLabel: string;
   confidence: Confidence;
   lastReviewed: string;
+  /** Optional confirmed extras; only set where a source exists. */
+  fit?: Partial<Record<'piercing' | 'tall' | 'couple', FitNote>>;
 }
+
+export interface FitNote { note: string; sourceUrl?: string }
+export interface ExtraInfo { label: string; hint: string }
 
 export interface City { id: string; name: string; blurb: string; badge: string | null }
 export interface TierInfo { label: string; short: string; description: string; color: string }

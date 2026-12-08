@@ -8,15 +8,50 @@
   "dataReviewedLabel": "December 8, 2026",
   "disclaimer": "Tattoo policies change without notice and can differ by branch, bath area, gender-side and staff. Listings here are compiled from public sources and are not a guarantee. Always confirm with the property before booking, and follow staff instructions on arrival. We may earn a commission when you book through our links, at no extra cost to you.",
   "network": [
-    { "id": "inked-onsen", "name": "Inked Onsen Japan", "url": "https://onsen.japantravellabs.com/", "blurb": "Day-trip onsen, sento and private baths that accept tattoos." },
-    { "id": "hakuba-snow", "name": "Hakuba Snow Compass", "url": "https://hakubacompass.com/", "blurb": "Ski and snow planning for Hakuba." },
-    { "id": "gachapon", "name": "Gachapon Finder", "url": "https://gacha.japantravellabs.com/", "blurb": "Find capsule-toy (gachapon) shops across Japan." }
+    {
+      "id": "inked-onsen",
+      "name": "Inked Onsen Japan",
+      "url": "https://onsen.japantravellabs.com/",
+      "blurb": "Day-trip onsen, sento and private baths that accept tattoos."
+    },
+    {
+      "id": "hakuba-snow",
+      "name": "Hakuba Snow Compass",
+      "url": "https://hakubacompass.com/",
+      "blurb": "Ski and snow planning for Hakuba."
+    },
+    {
+      "id": "gachapon",
+      "name": "Gachapon Finder",
+      "url": "https://gacha.japantravellabs.com/",
+      "blurb": "Find capsule-toy (gachapon) shops across Japan."
+    }
   ],
   "tiers": {
-    "friendly": { "label": "Tattoos welcome", "short": "Welcome", "description": "Public baths or the main spa area reported as open to guests with tattoos, no cover-up needed.", "color": "emerald" },
-    "sticker": { "label": "Cover with sticker", "short": "Sticker", "description": "Tattoos are allowed only if fully covered with a sticker or patch. Size limits usually apply.", "color": "amber" },
-    "private": { "label": "Private bath only", "short": "Private", "description": "Public baths are off-limits, but a private bath or a room with its own bath can be used.", "color": "sky" },
-    "nearby": { "label": "Friendly sento nearby", "short": "Nearby", "description": "The property itself has no tattoo-friendly bath, but a tattoo-friendly sento or onsen is a short trip away.", "color": "violet" }
+    "friendly": {
+      "label": "Tattoos welcome",
+      "short": "Welcome",
+      "description": "Public baths or the main spa area reported as open to guests with tattoos, no cover-up needed.",
+      "color": "emerald"
+    },
+    "sticker": {
+      "label": "Cover with sticker",
+      "short": "Sticker",
+      "description": "Tattoos are allowed only if fully covered with a sticker or patch. Size limits usually apply.",
+      "color": "amber"
+    },
+    "private": {
+      "label": "Private bath only",
+      "short": "Private",
+      "description": "Public baths are off-limits, but a private bath or a room with its own bath can be used.",
+      "color": "sky"
+    },
+    "nearby": {
+      "label": "Friendly sento nearby",
+      "short": "Nearby",
+      "description": "The property itself has no tattoo-friendly bath, but a tattoo-friendly sento or onsen is a short trip away.",
+      "color": "violet"
+    }
   },
   "confidence": {
     "official": "Policy stated on the property's own page",
@@ -39,7 +74,12 @@
     "priceNote": "Price band is a rough guide only: $ = capsule/budget, $$ = mid-range, $$$ = resort.",
     "stickerGuideTitle": "Staying somewhere that allows covered tattoos?",
     "sisterTitle": "More from Japan Travel Lab",
-    "reviewedBadge": "Data reviewed"
+    "reviewedBadge": "Data reviewed",
+    "moreFilters": "More filters (Piercing / Tall / Couple)",
+    "extrasNote": "Only stays where we found a source are tagged. A missing tag means “not confirmed yet”, not “not allowed”. Use the Ask a hotel template to check.",
+    "goodToKnow": "Good to know",
+    "askCta": "Not sure? Build an English/Japanese message to the hotel",
+    "noResultsExtras": "No confirmed stays match yet. We only tag what we can source, so this list grows slowly. Try removing a filter, or use the Ask a hotel template below."
   },
   "features": {
     "capsule": "Capsule / cabin",
@@ -48,5 +88,19 @@
     "public-bath": "Large public bath",
     "open-air": "Open-air bath",
     "private-bath": "Private bath"
+  },
+  "extras": {
+    "piercing": {
+      "label": "Piercing / nail-art friendly",
+      "hint": "Bathing rules for body piercings, long gel nails or extensions are relaxed, or a private bath avoids them."
+    },
+    "tall": {
+      "label": "Tall / plus-size friendly",
+      "hint": "Beds of about 200 cm or longer, roomy rooms, or extra-large yukata (LL/3L and up)."
+    },
+    "couple": {
+      "label": "Couple / family private bath",
+      "hint": "A reservable private (kashikiri) or in-room bath that couples and families can use together."
+    }
   }
 }

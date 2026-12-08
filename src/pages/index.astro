@@ -7,6 +7,7 @@ import SisterSitesSection from '../components/SisterSitesSection.astro';
 import HeroIllustration from '../components/HeroIllustration.astro';
 import TierIcon from '../components/TierIcon.astro';
 import ReferralBanner from '../components/ReferralBanner';
+import AskHotelBuilder from '../components/AskHotelBuilder';
 import StayFinder from '../components/StayFinder';
 import meta from '../data/meta.json';
 import stays from '../data/stays.json';
@@ -69,7 +70,13 @@ const jsonLd = [
     </section>
 
     <StayFinder client:load stays={allStays} cities={cities} tiers={meta.tiers} features={meta.features}
-                confidence={meta.confidence} ui={meta.ui} promo={promo} />
+                extras={meta.extras} confidence={meta.confidence} ui={meta.ui} promo={promo} />
+
+    <section id="ask" aria-labelledby="ask-h" class="scroll-mt-4">
+      <h2 id="ask-h" class="text-xl font-bold">Ask a hotel (EN/JA message builder)</h2>
+      <p class="mt-2 max-w-2xl text-sm text-ink/70">Tick what you need to know and copy a polite English and Japanese message. See also the <a class="underline underline-offset-2" href="/guides/ask-hotel-about-tattoos/">full guide</a>.</p>
+      <div class="mt-4"><AskHotelBuilder client:visible /></div>
+    </section>
 
     <StickerGuide />
 

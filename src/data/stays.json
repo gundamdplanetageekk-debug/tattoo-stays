@@ -169,7 +169,13 @@
     "policyUrl": "https://www.sakuramobile.jp/blog/japan-travel-guide/private-onsen-in-hakuba/",
     "policyLabel": "Sakura Mobile Hakuba private-onsen guide",
     "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "lastReviewed": "2026-12-01",
+    "fit": {
+      "couple": {
+        "note": "Private bath for couples & families",
+        "sourceUrl": "https://www.ikyu.com/en-us/00001677/"
+      }
+    }
   },
   {
     "id": "hotel-24sweets-hakuba",
