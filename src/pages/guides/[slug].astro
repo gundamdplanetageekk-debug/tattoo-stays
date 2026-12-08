@@ -8,7 +8,9 @@ import guides from '../../data/guides.json';
 export function getStaticPaths() {
   return guides.map((g) => ({ params: { slug: g.slug }, props: { guide: g } }));
 }
+interface Section { h2: string; paragraphs: string[]; template?: string; source?: { label: string; url: string } }
 const { guide } = Astro.props;
+const sections: Section[] = guide.sections;
 const path = `/guides/${guide.slug}/`;
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: guide.h1, description: guide.meta, mainEntityOfPage: meta.siteUrl + path,
@@ -22,10 +24,11 @@ const jsonLd = [
     <nav class="text-sm text-ink/60"><a class="underline" href="/">Home</a> › Guides</nav>
     <h1 class="text-3xl font-extrabold leading-tight">{guide.h1}</h1>
     <p class="text-lg text-ink/80">{guide.lead}</p>
-    {guide.sections.map((s) => (
+    {sections.map((s) => (
       <section>
         <h2 class="text-xl font-bold">{s.h2}</h2>
         {s.paragraphs.map((p) => <p class="mt-2 leading-relaxed">{p}</p>)}
+        {s.source && <p class="mt-2 text-sm"><a class="underline" href={s.source.url} target="_blank" rel="noopener noreferrer">{s.source.label}</a></p>}
         {s.template && <pre class="mt-3 whitespace-pre-wrap rounded-xl bg-ink p-4 text-sm text-white">{s.template}</pre>}
       </section>
     ))}

@@ -1,26 +1,7 @@
 [
   {
-    "id": "anshin-oyado-kyoto",
-    "name": "Anshin Oyado Premier Kyoto Shijo Karasuma",
-    "city": "kyoto",
-    "area": "Shijo-Karasuma",
-    "type": "capsule",
-    "tier": "friendly",
-    "priceBand": "$",
-    "features": [
-      "capsule",
-      "public-bath"
-    ],
-    "notes": "Capsule hotel by Sanza Co. The operator announced that guests with tattoos are accepted at all of its locations.",
-    "officialUrl": "https://www.anshin-oyado.jp/kyoto/",
-    "policyUrl": "https://www.eglobaltravelmedia.com.au/luxury-hotel-anshin-oyado-for-the-true-hot-spring-experience/",
-    "policyLabel": "eGlobal Travel Media report on Sanza's policy",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-01"
-  },
-  {
     "id": "anshin-oyado-ogikubo",
-    "name": "Anshin Oyado Premier Ogikubo",
+    "name": "Anshin Oyado Tokyo Woman Shinjuku Ogikubo (women only)",
     "city": "tokyo",
     "area": "Ogikubo",
     "type": "capsule",
@@ -30,12 +11,12 @@
       "capsule",
       "public-bath"
     ],
-    "notes": "Opened in 2016 as a tattoo-friendly capsule hotel and bar in west Tokyo. Only an older report was found, so confirm it still applies.",
-    "officialUrl": null,
+    "notes": "Women-only capsule hotel since March 2026 (it was previously men-only). The tattoo-friendly report dates from 2016, before that change, and the current official page does not mention tattoos, so confirm with the property before booking.",
+    "officialUrl": "https://www.anshin-oyado.jp/shop/ogikubo/",
     "policyUrl": "https://www.city-cost.com/blogs/City-Cost/MnB4M",
     "policyLabel": "City-Cost article (2016)",
     "confidence": "dated",
-    "lastReviewed": "2026-12-01"
+    "lastReviewed": "2026-12-08"
   },
   {
     "id": "hotel-cen-mannenyu",
@@ -59,17 +40,19 @@
     "city": "osaka",
     "area": "Shinsaibashi",
     "type": "hotel",
-    "tier": "friendly",
+    "tier": "sticker",
     "priceBand": "$$",
     "features": [
-      "public-bath"
+      "public-bath",
+      "open-air",
+      "sauna"
     ],
-    "notes": "Hotel with a rooftop SkySpa that a traveler guide describes as tattoo-friendly.",
-    "officialUrl": null,
-    "policyUrl": "https://rexby.com/YamaTrips.Japan/ttd/jcN6iUASSryVe1moY4sn3w",
-    "policyLabel": "Rexby traveler guide",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "notes": "Rooftop SkySpa with an open-air bath and sauna. The official page asks guests to cover any tattoos before entering the baths and says covers are provided at the front desk.",
+    "officialUrl": "https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/",
+    "policyUrl": "https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/",
+    "policyLabel": "CANDEO official SkySpa page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-08"
   },
   {
     "id": "candeo-osaka-tower",
@@ -81,14 +64,15 @@
     "priceBand": "$$",
     "features": [
       "public-bath",
-      "open-air"
+      "open-air",
+      "sauna"
     ],
-    "notes": "SkySpa with an open-air bath and a city view, described as tattoo-friendly in a traveler guide.",
-    "officialUrl": null,
-    "policyUrl": "https://rexby.com/YamaTrips.Japan/ttd/QwGYexuwRQSuKW8qyEBjyw",
-    "policyLabel": "Rexby traveler guide",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "notes": "SkySpa with an open-air bath, sauna and city view. The official page says guests with tattoos are welcome to use it.",
+    "officialUrl": "https://www.candeohotels.com/en/osaka-tower/skyspa/",
+    "policyUrl": "https://www.candeohotels.com/en/osaka-tower/skyspa/",
+    "policyLabel": "CANDEO official SkySpa page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-08"
   },
   {
     "id": "kabin-kyoto-umeyu",
@@ -119,14 +103,15 @@
     "features": [
       "onsen",
       "open-air",
-      "public-bath"
+      "public-bath",
+      "sauna"
     ],
-    "notes": "Hot spring with a hotel and restaurant at the foot of Mount Kurama, also open to day visitors. Listed as tattoo-friendly in a Kyoto bathing guide.",
-    "officialUrl": null,
-    "policyUrl": "https://www.snowmonkeyresorts.com/?p=411490",
-    "policyLabel": "Snow Monkey Resorts Kyoto bathing guide",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "notes": "Hot spring at the foot of Mount Kurama with day bathing and five guest rooms. The official Q&A says guests with tattoos may use it (members of organized crime groups are excluded).",
+    "officialUrl": "https://kurama-spa.com/",
+    "policyUrl": "https://kurama-spa.com/",
+    "policyLabel": "Kurama Onsen official Q&A (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-08"
   },
   {
     "id": "manyo-club-minato-mirai",
@@ -142,12 +127,12 @@
       "open-air",
       "private-bath"
     ],
-    "notes": "Large spa with open-air baths, saunas and family baths. Entry with tattoos is reported only when they are fully covered by the facility's own cover stickers.",
-    "officialUrl": null,
-    "policyUrl": "https://japanese-onsen.com/?p=39243",
-    "policyLabel": "Japanese-onsen.com listing",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "notes": "Large spa complex. Tattoos are accepted only if no more than two of the facility's designated cover stickers (up to 11 x 20 cm each) hide them. Tell staff on arrival and keep them covered everywhere in the building.",
+    "officialUrl": "https://manyo.co.jp/mm21/",
+    "policyUrl": "https://manyo.co.jp/mm21/tatoo_manyo/",
+    "policyLabel": "Manyo Club official tattoo notice (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-08"
   },
   {
     "id": "dormy-inn-yokohama",
@@ -223,5 +208,45 @@
     "policyLabel": "Samurai Sauna Magazine tattoo-friendly feature",
     "confidence": "reported",
     "lastReviewed": "2026-12-01"
+  },
+  {
+    "id": "mitsui-garden-fukuoka-gion",
+    "name": "Mitsui Garden Hotel Fukuoka Gion",
+    "city": "fukuoka",
+    "area": "Gion, Hakata",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air",
+      "sauna"
+    ],
+    "notes": "13th-floor large bath for overnight guests with indoor and open-air baths and a steam sauna. The official bath page says the hotel has removed its restrictions on body art and tattoos.",
+    "officialUrl": "https://www.gardenhotels.co.jp/fukuoka-gion/",
+    "policyUrl": "https://www.gardenhotels.co.jp/fukuoka-gion/bath/",
+    "policyLabel": "Mitsui Garden Hotel official bath page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-08"
+  },
+  {
+    "id": "miyako-hotel-hakata",
+    "name": "Miyako Hotel Hakata (SPA lucida)",
+    "city": "fukuoka",
+    "area": "Hakata Station",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$$",
+    "features": [
+      "onsen",
+      "sauna",
+      "public-bath"
+    ],
+    "notes": "Rooftop hot spring spa. Only fashion tattoos that a cover sticker (200 yen each) can hide are allowed; the official page says people with irezumi (traditional Japanese tattoos) cannot enter.",
+    "officialUrl": "https://www.miyakohotels.ne.jp/hakata/",
+    "policyUrl": "https://www.miyakohotels.ne.jp/hakata/spa/",
+    "policyLabel": "Miyako Hotel Hakata official spa page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-08"
   }
 ]

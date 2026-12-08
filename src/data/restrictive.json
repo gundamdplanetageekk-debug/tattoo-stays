@@ -3,5 +3,9 @@
   { "name": "Capsule & Spa Grand Sauna Shinsaibashi", "city": "Osaka", "note": "Listing states guests with tattoos cannot use the on-site public baths.", "sourceUrl": "https://expedia.com.au/Osaka-Hotels-Capsule-Spa-Grand-Sauna-Shinsaibashi.h10346205.Hotel-Information" },
   { "name": "Capsule Inn Sapporo", "city": "Sapporo", "note": "Listing says guests with a tattoo cannot be accommodated.", "sourceUrl": "https://www.frommers.com/destinations/sapporo/hotels/capsule-inn-sapporo" },
   { "name": "Hotel Cabinas Fukuoka", "city": "Fukuoka", "note": "Marked \"No Tattoos\" in a sauna directory.", "sourceUrl": "https://samurai-sauna-magazine.com/en/facilities/facility-1761955213309" },
-  { "name": "Natural Hot Spring Yaoji Hakata Hotel", "city": "Fukuoka", "note": "Booking listing warns guests with a tattoo may not be allowed in public bathing areas.", "sourceUrl": "https://hotels.flytap.com/hotel/jp/yaoji-hakata.en-gb.html?aid=304142" }
+  { "name": "Natural Hot Spring Yaoji Hakata Hotel", "city": "Fukuoka", "note": "Booking listing warns guests with a tattoo may not be allowed in public bathing areas.", "sourceUrl": "https://hotels.flytap.com/hotel/jp/yaoji-hakata.en-gb.html?aid=304142" },
+  { "name": "Hotel Resol Trinity Hakata", "city": "Fukuoka", "note": "Asked about tattoos and tattoo stickers, the hotel answered on a booking site (October 2024) that it firmly declines use of the large bath.", "sourceUrl": "https://www.jalan.net/yad356316/qa/0002602060.html" },
+  { "name": "Jozankei Tsuruga Resort Spa Mori no Uta", "city": "Sapporo", "note": "Official FAQ says guests with tattoos may not use the public bath.", "sourceUrl": "https://www.morino-uta.com/en/about/faq.html" },
+  { "name": "Jozankei View Hotel", "city": "Sapporo", "note": "Official FAQ bars tattoos, temporary tattoos and body paint from the baths and pools.", "sourceUrl": "https://en.jozankeiview.com/faq/" },
+  { "name": "Hatagoya Jozankei Shoten", "city": "Sapporo", "note": "Official bath page asks people with tattoos to refrain, in its day-bathing section. Ask about overnight stays.", "sourceUrl": "https://jyozankei-shoten.com/onsen/" }
 ]

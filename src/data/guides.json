@@ -36,8 +36,70 @@
       }
     ],
     "faq": [
-      { "q": "Should I mention tattoos when I book?", "a": "It is a good idea if you plan to use a shared bath or sauna. Policies differ by bath area, and staff may decide on the day, so having the answer in writing helps." },
-      { "q": "What if the hotel does not reply?", "a": "Choose a stay with a private bath or a room with its own bath, or one that states its tattoo policy on its own page." }
+      {
+        "q": "Should I mention tattoos when I book?",
+        "a": "It is a good idea if you plan to use a shared bath or sauna. Policies differ by bath area, and staff may decide on the day, so having the answer in writing helps."
+      },
+      {
+        "q": "What if the hotel does not reply?",
+        "a": "Choose a stay with a private bath or a room with its own bath, or one that states its tattoo policy on its own page."
+      }
+    ]
+  },
+  {
+    "slug": "tattoo-cover-sticker-rules",
+    "title": "Tattoo Cover Sticker Rules at Japanese Hotel Baths and Spas",
+    "h1": "Tattoo cover sticker rules compared: sizes, cost and who provides them",
+    "meta": "How three Japanese baths in Yokohama, Osaka and Fukuoka handle covered tattoos: sticker size limits, cost and where to get them, from their official pages.",
+    "lead": "\"Cover it with a sticker\" means different things at different places. These three rules come from each facility's own page, checked on December 8, 2026. Confirm before you go.",
+    "sections": [
+      {
+        "h2": "Manyo Club Yokohama Minato Mirai",
+        "paragraphs": [
+          "Up to two of the facility's designated cover stickers, each no larger than 11 x 20 cm. If the stickers cannot hide everything, the exception does not apply.",
+          "Tell staff when you arrive: the notice says guests who enter without doing so must leave. Stickers stay on throughout your visit, not only in the bath."
+        ],
+        "source": {
+          "label": "Official notice (Japanese)",
+          "url": "https://manyo.co.jp/mm21/tatoo_manyo/"
+        }
+      },
+      {
+        "h2": "CANDEO Hotels Osaka Shinsaibashi (SkySpa)",
+        "paragraphs": [
+          "Guests are asked to cover any tattoos before entering the baths, and covers are provided at the front desk. The page does not state a size limit or a price."
+        ],
+        "source": {
+          "label": "Official SkySpa page",
+          "url": "https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/"
+        }
+      },
+      {
+        "h2": "Miyako Hotel Hakata (SPA lucida, Fukuoka)",
+        "paragraphs": [
+          "Fashion tattoos only, and only if a cover sticker can hide them. Stickers cost 200 yen each. The page says people with irezumi (traditional Japanese tattoos) cannot enter."
+        ],
+        "source": {
+          "label": "Official spa page (Japanese)",
+          "url": "https://www.miyakohotels.ne.jp/hakata/spa/"
+        }
+      },
+      {
+        "h2": "Before you rely on a sticker",
+        "paragraphs": [
+          "Measure your tattoos and compare them with the limit. Ask whether your own patches are accepted or only the facility's. If your tattoos are large or numerous, choose a private bath or a room with its own bath."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I bring my own tattoo cover stickers?",
+        "a": "It depends on the property. Manyo Club's notice refers to its own designated stickers, so ask before assuming that yours will be accepted."
+      },
+      {
+        "q": "Does one sticker rule apply across Japan?",
+        "a": "No. Size limits, price and which tattoos qualify are set by each facility."
+      }
     ]
   }
 ]
