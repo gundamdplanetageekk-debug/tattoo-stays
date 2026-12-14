@@ -1,0 +1,52 @@
+{
+  "hotel-cen-mannenyu": {
+    "fingerprint": "e01a70dd31cee64c",
+    "checked": "2026-12-14",
+    "mentions": 12
+  },
+  "candeo-osaka-shinsaibashi": {
+    "fingerprint": "2efcf56c3e434329",
+    "checked": "2026-12-14",
+    "mentions": 2
+  },
+  "candeo-osaka-tower": {
+    "fingerprint": "12743b2e800422fc",
+    "checked": "2026-12-14",
+    "mentions": 1
+  },
+  "kabin-kyoto-umeyu": {
+    "fingerprint": "a930f46404457ab5",
+    "checked": "2026-12-14",
+    "mentions": 12
+  },
+  "kurama-onsen": {
+    "fingerprint": "f103299a9d8c19e2",
+    "checked": "2026-12-14",
+    "mentions": 1
+  },
+  "manyo-club-minato-mirai": {
+    "fingerprint": "1c3348ae5cc6e200",
+    "checked": "2026-12-14",
+    "mentions": 2
+  },
+  "dormy-inn-yokohama": {
+    "fingerprint": "a40e36ba1be4505a",
+    "checked": "2026-12-14",
+    "mentions": 3
+  },
+  "sierra-resort-hakuba": {
+    "fingerprint": "eabb527c2b768cae",
+    "checked": "2026-12-14",
+    "mentions": 12
+  },
+  "mitsui-garden-fukuoka-gion": {
+    "fingerprint": "e3b0c44298fc1c14",
+    "checked": "2026-12-14",
+    "mentions": 0
+  },
+  "miyako-hotel-hakata": {
+    "fingerprint": "8441c43418821cb1",
+    "checked": "2026-12-14",
+    "mentions": 2
+  }
+}
