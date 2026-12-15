@@ -7,5 +7,8 @@
   { "name": "Hotel Resol Trinity Hakata", "city": "Fukuoka", "note": "Asked about tattoos and tattoo stickers, the hotel answered on a booking site (October 2024) that it firmly declines use of the large bath.", "sourceUrl": "https://www.jalan.net/yad356316/qa/0002602060.html" },
   { "name": "Jozankei Tsuruga Resort Spa Mori no Uta", "city": "Sapporo", "note": "Official FAQ says guests with tattoos may not use the public bath.", "sourceUrl": "https://www.morino-uta.com/en/about/faq.html" },
   { "name": "Jozankei View Hotel", "city": "Sapporo", "note": "Official FAQ bars tattoos, temporary tattoos and body paint from the baths and pools.", "sourceUrl": "https://en.jozankeiview.com/faq/" },
-  { "name": "Hatagoya Jozankei Shoten", "city": "Sapporo", "note": "Official bath page asks people with tattoos to refrain, in its day-bathing section. Ask about overnight stays.", "sourceUrl": "https://jyozankei-shoten.com/onsen/" }
+  { "name": "Hatagoya Jozankei Shoten", "city": "Sapporo", "note": "Official bath page asks people with tattoos to refrain, in its day-bathing section. Ask about overnight stays.", "sourceUrl": "https://jyozankei-shoten.com/onsen/" },
+  { "name": "Dormy Inn Ueno Okachimachi", "city": "Tokyo", "note": "Official bath page says guests with tattoos may not bathe.", "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/ueno/spa/" },
+  { "name": "Dormy Inn Premium Osaka Kitahama", "city": "Osaka", "note": "Official bath page says guests with tattoos may not bathe.", "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/osakakitahama/spa/" },
+  { "name": "Hotel Elcient Kyoto Hachijoguchi", "city": "Kyoto", "note": "Official FAQ says guests with tattoos may not use the large bath.", "sourceUrl": "https://www.elcient.com/kyoto/bath/" }
 ]

@@ -1,5 +1,36 @@
 # Changelog
 
+## 2026-12-15
+
+**Verified** (review dates updated)
+- Hotel Cen, KABIN Kyoto, Sierra Resort Hakuba, HOTEL 24sweets Hakuba: no change found (third-party sources only; Sierra's official site could not be opened).
+- "Dormy Inn Yokohama" renamed to global cabin Yokohama Chinatown, the property the official FAQ actually describes; policy unchanged.
+
+**Changed**
+- Noboribetsu Grand Hotel: friendly -> sticker, "dated". The old feature page is no longer available; a current directory page says cover sticker only.
+
+**Added**
+- Mitsui Garden Hotel Sapporo (friendly), APA Hotel Sapporo Odori-Ekimae-Minami (sticker), Candeo Hotels Tokyo Roppongi (friendly), Candeo Hotels Tokyo Shimbashi (sticker, conflicting notices).
+- Restrictive list: Dormy Inn Ueno Okachimachi, Dormy Inn Premium Osaka Kitahama, Hotel Elcient Kyoto Hachijoguchi.
+- FAQ on cover stickers; guide on Japanese tattoo wording.
+- No new Fukuoka stay: nothing verifiable found.
+
+**Sources**
+- https://www.booking.com/articles/5-tattoo-friendly-onsens-in-and-around-tokyo.en-gb.html
+- https://www.kabinhotel.com/articles/kyotos-top-ryokans-with-hot-springs-for-tattooed-people
+- https://global.dormy-hotels.com/gc-yokohama/faqs
+- https://www.sakuramobile.jp/blog/japan-travel-guide/private-onsen-in-hakuba/
+- https://japanese-onsen.com/fil/ryokans/hotel-24-sweets-hakuba/
+- https://samurai-sauna-magazine.com/ja/facilities/facility-1762148682356
+- https://www.gardenhotels.co.jp/sapporo/bath/
+- https://www.jalan.net/yad314923/qa/0006167746.html
+- https://www.candeohotels.com/ja/tokyo-roppongi/skyspa/
+- https://www.candeohotels.com/ja/tokyo-shimbashi/skyspa/
+- https://www.candeohotels.com/ja/tokyo-shimbashi/information/20240501_shimbashi_skyspa/
+- https://dormy-hotels.com/dormyinn/hotels/ueno/spa/
+- https://dormy-hotels.com/dormyinn/hotels/osakakitahama/spa/
+- https://www.elcient.com/kyoto/bath/
+
 ## 2026-12-08
 
 **Verified**

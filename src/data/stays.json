@@ -32,7 +32,7 @@
     "policyUrl": "https://hotels.flytap.com/articles/5-tattoo-friendly-onsens-in-and-around-tokyo.en-gb.html?aid=304142",
     "policyLabel": "Tattoo-friendly onsens in and around Tokyo (guide)",
     "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "lastReviewed": "2026-12-15"
   },
   {
     "id": "candeo-osaka-shinsaibashi",
@@ -90,7 +90,7 @@
     "policyUrl": "https://www.kabinhotel.com/articles/kyotos-top-ryokans-with-hot-springs-for-tattooed-people",
     "policyLabel": "KABIN Hotel guide to tattoo-friendly baths in Kyoto",
     "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "lastReviewed": "2026-12-15"
   },
   {
     "id": "kurama-onsen",
@@ -136,21 +136,21 @@
   },
   {
     "id": "dormy-inn-yokohama",
-    "name": "Dormy Inn Yokohama (private bath)",
+    "name": "global cabin Yokohama Chinatown (Dormy Inn group, private bath)",
     "city": "yokohama",
-    "area": "Yokohama",
+    "area": "Yokohama Chinatown",
     "type": "hotel",
     "tier": "private",
     "priceBand": "$$",
     "features": [
       "private-bath"
     ],
-    "notes": "Official FAQ: guests with tattoos cannot use the bathing facilities, including the spa and sauna, but the private bath on B1F can be used.",
+    "notes": "Official FAQ: guests with tattoos cannot use the shared bathing facilities, including the spa and sauna, but the private bath on B1F can be used. Reserve it at the front desk.",
     "officialUrl": "https://global.dormy-hotels.com/gc-yokohama/faqs",
     "policyUrl": "https://global.dormy-hotels.com/gc-yokohama/faqs",
-    "policyLabel": "Dormy Inn official FAQ",
+    "policyLabel": "global cabin Yokohama Chinatown official FAQ",
     "confidence": "official",
-    "lastReviewed": "2026-12-01"
+    "lastReviewed": "2026-12-15"
   },
   {
     "id": "sierra-resort-hakuba",
@@ -169,7 +169,7 @@
     "policyUrl": "https://www.sakuramobile.jp/blog/japan-travel-guide/private-onsen-in-hakuba/",
     "policyLabel": "Sakura Mobile Hakuba private-onsen guide",
     "confidence": "reported",
-    "lastReviewed": "2026-12-01",
+    "lastReviewed": "2026-12-15",
     "fit": {
       "couple": {
         "note": "Private bath for couples & families",
@@ -193,7 +193,7 @@
     "policyUrl": "https://japanese-onsen.com/fil/ryokans/hotel-24-sweets-hakuba/",
     "policyLabel": "Japanese-onsen.com listing",
     "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "lastReviewed": "2026-12-15"
   },
   {
     "id": "noboribetsu-grand-hotel",
@@ -201,19 +201,19 @@
     "city": "sapporo",
     "area": "Noboribetsu Onsen, Hokkaido",
     "type": "resort",
-    "tier": "friendly",
+    "tier": "sticker",
     "priceBand": "$$$",
     "features": [
       "onsen",
       "sauna",
       "open-air"
     ],
-    "notes": "Onsen resort with a sky-high spa and saunas, included in a Tattoo-Friendly Onsen & Sauna feature. Noboribetsu is outside Sapporo city, so plan transport.",
-    "officialUrl": null,
-    "policyUrl": "https://samurai-sauna-magazine.com/en/features/tattoo-friendly",
-    "policyLabel": "Samurai Sauna Magazine tattoo-friendly feature",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-01"
+    "notes": "Onsen resort with open-air baths and saunas. A sauna directory says the large bath is open to guests whose tattoos are fully hidden by a designated cover sticker; we found no statement from the hotel, so confirm with the property. Noboribetsu is outside Sapporo city.",
+    "officialUrl": "https://www.nobogura.co.jp/",
+    "policyUrl": "https://samurai-sauna-magazine.com/ja/facilities/facility-1762148682356",
+    "policyLabel": "Samurai Sauna Magazine facility page (Japanese)",
+    "confidence": "dated",
+    "lastReviewed": "2026-12-15"
   },
   {
     "id": "mitsui-garden-fukuoka-gion",
@@ -254,5 +254,81 @@
     "policyLabel": "Miyako Hotel Hakata official spa page (Japanese)",
     "confidence": "official",
     "lastReviewed": "2026-12-08"
+  },
+  {
+    "id": "mitsui-garden-sapporo",
+    "name": "Mitsui Garden Hotel Sapporo",
+    "city": "sapporo",
+    "area": "Central Sapporo",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath"
+    ],
+    "notes": "Second-floor large bath, free and for overnight guests only. The official bath page says the hotel has removed its restrictions on body art and tattoos.",
+    "officialUrl": "https://www.gardenhotels.co.jp/sapporo/",
+    "policyUrl": "https://www.gardenhotels.co.jp/sapporo/bath/",
+    "policyLabel": "Mitsui Garden Hotel official bath page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-15"
+  },
+  {
+    "id": "apa-sapporo-odori-ekimae-minami",
+    "name": "APA Hotel Sapporo Odori-Ekimae-Minami",
+    "city": "sapporo",
+    "area": "Odori",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "public-bath"
+    ],
+    "notes": "The hotel's answer on a booking site (April 2025) says the large bath is allowed only if cover stickers (10 x 12 cm, up to two per person per night, free at the front desk) fully hide your tattoos.",
+    "officialUrl": null,
+    "policyUrl": "https://www.jalan.net/yad314923/qa/0006167746.html",
+    "policyLabel": "Hotel's Q&A answer on Jalan (Japanese)",
+    "confidence": "reported",
+    "lastReviewed": "2026-12-15"
+  },
+  {
+    "id": "candeo-tokyo-roppongi",
+    "name": "Candeo Hotels Tokyo Roppongi",
+    "city": "tokyo",
+    "area": "Roppongi",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air",
+      "sauna"
+    ],
+    "notes": "SkySpa for overnight guests with indoor and open-air baths and a sauna. The official page says restrictions on body art and tattoos were removed in May 2023.",
+    "officialUrl": "https://www.candeohotels.com/ja/tokyo-roppongi/skyspa/",
+    "policyUrl": "https://www.candeohotels.com/ja/tokyo-roppongi/skyspa/",
+    "policyLabel": "CANDEO official SkySpa page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-15"
+  },
+  {
+    "id": "candeo-tokyo-shimbashi",
+    "name": "Candeo Hotels Tokyo Shimbashi",
+    "city": "tokyo",
+    "area": "Shimbashi",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air",
+      "sauna"
+    ],
+    "notes": "SkySpa for overnight guests. The official SkySpa page asks tattooed guests to use cover stickers, while a 2024 notice on the same site says restrictions were lifted, so confirm with the property and plan to cover.",
+    "officialUrl": "https://www.candeohotels.com/ja/tokyo-shimbashi/skyspa/",
+    "policyUrl": "https://www.candeohotels.com/ja/tokyo-shimbashi/skyspa/",
+    "policyLabel": "CANDEO official SkySpa page (Japanese)",
+    "confidence": "dated",
+    "lastReviewed": "2026-12-15"
   }
 ]

@@ -101,5 +101,47 @@
         "a": "No. Size limits, price and which tattoos qualify are set by each facility."
       }
     ]
+  },
+  {
+    "slug": "japanese-tattoo-signs",
+    "title": "Japanese Tattoo Signs at Onsen and Hotel Baths: Words to Recognise",
+    "h1": "Reading Japanese tattoo rules: the words to look for",
+    "meta": "What タトゥー, 刺青, 入れ墨, お断り and シール mean on bath signs and hotel pages in Japan, so you can spot a ban or a cover-sticker exception.",
+    "lead": "Many bath rules are written only in Japanese. A few words are enough to tell whether a sign or web page is about tattoos, and whether it refuses them or makes an exception.",
+    "sections": [
+      {
+        "h2": "Words that mean tattoo",
+        "paragraphs": [
+          "タトゥー (tatū) is the loanword for tattoo.",
+          "刺青 and 入れ墨 (both usually read irezumi) also mean tattoo, and often appear next to タトゥー. Some facilities treat irezumi differently from small fashion tattoos, so read the full rule."
+        ]
+      },
+      {
+        "h2": "Words that mean no",
+        "paragraphs": [
+          "お断り (okotowari) means entry or use is refused.",
+          "ご遠慮ください (goenryo kudasai) is a polite request to refrain. Treat it as a no, not as a suggestion."
+        ]
+      },
+      {
+        "h2": "Words that signal an exception",
+        "paragraphs": [
+          "シール (shīru) means sticker, and カバーシール is a cover sticker. A phrase such as 隠せる場合 (only if it can be hidden) sets the condition.",
+          "貸切風呂 (kashikiri buro) is a reservable private bath. 客室風呂 or 部屋風呂 is a bath in your room."
+        ]
+      },
+      {
+        "h2": "Read the whole sentence",
+        "paragraphs": [
+          "A page can open with a refusal and add an exception afterwards, often starting with 但し or ただし (however). Sizes and the number of stickers usually follow. If you are unsure, send the hotel our message template and keep the reply."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does タトゥー可 mean?",
+        "a": "可 means permitted, so タトゥー可 indicates tattoos are allowed. 不可 means not permitted. Check for conditions such as sticker size."
+      }
+    ]
   }
 ]
