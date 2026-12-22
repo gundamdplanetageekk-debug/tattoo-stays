@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-22 (second follow-up)
+
+**Verified**: Global cabin Yokohama Chinatown (private bath only), Mitsui Garden Hotel Sapporo (welcome), Candeo Tokyo Roppongi (welcome): no change.
+
+**Added**: Mitsui Garden Hotel Fukuoka Nakasu (friendly), Candeo Hotels Fukuoka Tenjin (sticker), Hotel Terrace Yokohama Sakuragicho (sticker). Restrictive list: Hotel Comento Yokohama Kannai, APA Hotel & Resort Yokohama Bay Tower, Hakata Onsen Fujinoen.
+
+**Not added**: Dormy Inn Sapporo Annex (its official bath page says refused, its FAQ says stickers allowed).
+
+**Sources**
+- https://www.gardenhotels.co.jp/fukuoka-nakasu/bath/
+- https://www.candeohotels.com/ja/fukuoka-tenjin/skyspa/
+- https://breezbay-group.com/terrace/bath/
+- https://www.hotelcomento-yokohamakannai.jp/bath/
+- https://www.apahotel.com/resort/yokohama/spa/
+- https://www.fujinoen.co.jp/onsen/
+- https://global.dormy-hotels.com/gc-yokohama/faqs
+- https://www.gardenhotels.co.jp/sapporo/bath/
+- https://www.candeohotels.com/ja/tokyo-roppongi/skyspa/
+
 ## 2026-12-22
 
 **Verified** (official pages re-read, review dates updated)

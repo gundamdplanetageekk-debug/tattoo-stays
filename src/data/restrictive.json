@@ -82,5 +82,23 @@
     "city": "Sapporo",
     "note": "The official public-bath guide says guests with tattoos cannot use the large bath.",
     "sourceUrl": "https://www.granbellhotel.jp/sapporoby/pdf/spa_manner.pdf"
+  },
+  {
+    "name": "Hotel Comento Yokohama Kannai",
+    "city": "Yokohama",
+    "note": "The official bath page says people with irezumi or tattoos are refused entry.",
+    "sourceUrl": "https://www.hotelcomento-yokohamakannai.jp/bath/"
+  },
+  {
+    "name": "APA Hotel & Resort Yokohama Bay Tower",
+    "city": "Yokohama",
+    "note": "The official spa page says people with tattoos are firmly refused entry.",
+    "sourceUrl": "https://www.apahotel.com/resort/yokohama/spa/"
+  },
+  {
+    "name": "Hakata Onsen Fujinoen",
+    "city": "Fukuoka",
+    "note": "The official Q&A asks guests with irezumi to refrain from using the bath.",
+    "sourceUrl": "https://www.fujinoen.co.jp/onsen/"
   }
 ]

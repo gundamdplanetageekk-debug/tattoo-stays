@@ -151,7 +151,7 @@
     "policyUrl": "https://global.dormy-hotels.com/gc-yokohama/faqs",
     "policyLabel": "global cabin Yokohama Chinatown official FAQ",
     "confidence": "official",
-    "lastReviewed": "2026-12-15"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "sierra-resort-hakuba",
@@ -272,7 +272,7 @@
     "policyUrl": "https://www.gardenhotels.co.jp/sapporo/bath/",
     "policyLabel": "Mitsui Garden Hotel official bath page (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-15"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "apa-sapporo-odori-ekimae-minami",
@@ -310,7 +310,7 @@
     "policyUrl": "https://www.candeohotels.com/ja/tokyo-roppongi/skyspa/",
     "policyLabel": "CANDEO official SkySpa page (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-15"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "candeo-tokyo-shimbashi",
@@ -467,6 +467,62 @@
     "officialUrl": "https://www.uds-hotels.com/yuen/sapporo/",
     "policyUrl": "https://www.uds-hotels.com/yuen/sapporo/qa/",
     "policyLabel": "Yuen Sapporo official Q&A (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "mitsui-garden-fukuoka-nakasu",
+    "name": "Mitsui Garden Hotel Fukuoka Nakasu",
+    "city": "fukuoka",
+    "area": "Nakasu, Hakata",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath"
+    ],
+    "notes": "Top-floor (13th) large bath with a view over Nakasu, two minutes' walk from Nakasu-Kawabata Station. The official bath page says the hotel has removed its restrictions on body art and tattoos.",
+    "officialUrl": "https://www.gardenhotels.co.jp/fukuoka-nakasu/",
+    "policyUrl": "https://www.gardenhotels.co.jp/fukuoka-nakasu/bath/",
+    "policyLabel": "Mitsui Garden Hotel official bath page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "candeo-fukuoka-tenjin",
+    "name": "Candeo Hotels Fukuoka Tenjin",
+    "city": "fukuoka",
+    "area": "Tenjin",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air",
+      "sauna"
+    ],
+    "notes": "Rooftop SkySpa with an open-air bath, indoor bath and dry sauna. The official page asks guests with tattoos to use the hotel's tattoo cover stickers, and says day-trip bathing is not available whether or not a sticker is used.",
+    "officialUrl": "https://www.candeohotels.com/ja/fukuoka-tenjin/",
+    "policyUrl": "https://www.candeohotels.com/ja/fukuoka-tenjin/skyspa/",
+    "policyLabel": "CANDEO official SkySpa page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "hotel-terrace-yokohama-sakuragicho",
+    "name": "Hotel Terrace Yokohama Sakuragicho",
+    "city": "yokohama",
+    "area": "Sakuragicho",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "public-bath"
+    ],
+    "notes": "Large bath five minutes' walk from Sakuragicho Station. The official page says tattoos are generally refused, but guests may use the bath if one 8 x 10 cm cover sticker fully hides the tattoo. Guests must bring their own sticker. Private baths are not mentioned.",
+    "officialUrl": "https://breezbay-group.com/terrace/",
+    "policyUrl": "https://breezbay-group.com/terrace/bath/",
+    "policyLabel": "Hotel Terrace official bath page (Japanese)",
     "confidence": "official",
     "lastReviewed": "2026-12-22"
   }
