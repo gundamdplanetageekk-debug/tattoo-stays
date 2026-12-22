@@ -5,18 +5,19 @@
     "city": "tokyo",
     "area": "Ogikubo",
     "type": "capsule",
-    "tier": "friendly",
+    "tier": "sticker",
     "priceBand": "$",
     "features": [
       "capsule",
+      "sauna",
       "public-bath"
     ],
-    "notes": "Women-only capsule hotel since March 2026 (it was previously men-only). The tattoo-friendly report dates from 2016, before that change, and the current official page does not mention tattoos, so confirm with the property before booking.",
+    "notes": "Women-only capsule hotel (since March 2026) with an artificial hot spring and a self-ladle sauna for guests. The official house rules say guests with tattoos or body art must wear the hotel's cover sticker, sold for 100 yen each. The rules do not spell out how many stickers are allowed or name the bath specifically, so confirm with the property.",
     "officialUrl": "https://www.anshin-oyado.jp/shop/ogikubo/",
-    "policyUrl": "https://www.city-cost.com/blogs/City-Cost/MnB4M",
-    "policyLabel": "City-Cost article (2016)",
-    "confidence": "dated",
-    "lastReviewed": "2026-12-08"
+    "policyUrl": "https://www.anshin-oyado.jp/topics/agreement/?id=id01",
+    "policyLabel": "Anshin Oyado official lodging terms and house rules (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "hotel-cen-mannenyu",
@@ -52,7 +53,7 @@
     "policyUrl": "https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/",
     "policyLabel": "CANDEO official SkySpa page",
     "confidence": "official",
-    "lastReviewed": "2026-12-08"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "candeo-osaka-tower",
@@ -72,7 +73,7 @@
     "policyUrl": "https://www.candeohotels.com/en/osaka-tower/skyspa/",
     "policyLabel": "CANDEO official SkySpa page",
     "confidence": "official",
-    "lastReviewed": "2026-12-08"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "kabin-kyoto-umeyu",
@@ -111,7 +112,7 @@
     "policyUrl": "https://kurama-spa.com/",
     "policyLabel": "Kurama Onsen official Q&A (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-08"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "manyo-club-minato-mirai",
@@ -132,7 +133,7 @@
     "policyUrl": "https://manyo.co.jp/mm21/tatoo_manyo/",
     "policyLabel": "Manyo Club official tattoo notice (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-08"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "dormy-inn-yokohama",
@@ -233,7 +234,7 @@
     "policyUrl": "https://www.gardenhotels.co.jp/fukuoka-gion/bath/",
     "policyLabel": "Mitsui Garden Hotel official bath page (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-08"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "miyako-hotel-hakata",
@@ -253,7 +254,7 @@
     "policyUrl": "https://www.miyakohotels.ne.jp/hakata/spa/",
     "policyLabel": "Miyako Hotel Hakata official spa page (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-08"
+    "lastReviewed": "2026-12-22"
   },
   {
     "id": "mitsui-garden-sapporo",
@@ -330,5 +331,83 @@
     "policyLabel": "CANDEO official SkySpa page (Japanese)",
     "confidence": "dated",
     "lastReviewed": "2026-12-15"
+  },
+  {
+    "id": "candeo-osaka-namba",
+    "name": "Candeo Hotels Osaka Namba",
+    "city": "osaka",
+    "area": "Namba, Osaka Minami",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air",
+      "sauna"
+    ],
+    "notes": "Rooftop SkySpa with an open-air bath, indoor bath and sauna, free for hotel guests. The official page says guests with tattoos are welcome to use it.",
+    "officialUrl": "https://www.candeohotels.com/en/osaka-namba/",
+    "policyUrl": "https://www.candeohotels.com/en/osaka-namba/skyspa/",
+    "policyLabel": "CANDEO official SkySpa page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "candeo-kyoto-karasuma-rokkaku",
+    "name": "Candeo Hotels Kyoto Karasuma Rokkaku",
+    "city": "kyoto",
+    "area": "Karasuma Rokkaku, central Kyoto",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "open-air",
+      "sauna"
+    ],
+    "notes": "SkySpa with an open-air bath, indoor bath and sauna (dry sauna on the men's side, mist sauna on the women's), free for hotel guests. The official page says guests with tattoos are welcome to use it.",
+    "officialUrl": "https://candeohotels.com/en/kyoto-rokkaku/",
+    "policyUrl": "https://candeohotels.com/en/kyoto-rokkaku/skyspa",
+    "policyLabel": "CANDEO official SkySpa page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "intergate-osaka-umeda",
+    "name": "Hotel Intergate Osaka Umeda",
+    "city": "osaka",
+    "area": "Umeda",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "public-bath",
+      "sauna"
+    ],
+    "notes": "Communal bath on the 18th floor with a dry sauna and cold-water bath on the men's side and a jet spa on the women's. The official page allows tattoos only if up to two cover stickers (10 x 15 cm) fully hide them; stickers are available at the front desk.",
+    "officialUrl": "https://www.intergatehotels.jp/osaka-umeda/en/",
+    "policyUrl": "https://www.intergatehotels.jp/osaka-umeda/en/bath/",
+    "policyLabel": "Intergate Hotels official bath page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "vessel-hotel-campana-kyoto-gojo",
+    "name": "Vessel Hotel Campana Kyoto Gojo",
+    "city": "kyoto",
+    "area": "Gojo, Shimogyo-ku",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$",
+    "features": [
+      "public-bath",
+      "sauna"
+    ],
+    "notes": "Public bath with a sauna and cold-water bath. The official page says tattoos are allowed only if they can be hidden with two 8 x 10 cm cover stickers from the front desk; guests who are drunk cannot bathe.",
+    "officialUrl": "https://vessel-hotel.jp/en/campana/kyoto/",
+    "policyUrl": "https://vessel-hotel.jp/en/campana/kyoto/bath",
+    "policyLabel": "Vessel Hotel official bath page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
   }
 ]

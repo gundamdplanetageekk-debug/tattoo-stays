@@ -1,5 +1,31 @@
 # Changelog
 
+## 2026-12-22
+
+**Verified** (official pages re-read, review dates updated)
+- Candeo Osaka Shinsaibashi (cover required, covers free), Candeo Osaka The Tower (welcome), Kurama Onsen (welcome), Manyo Club Minato Mirai (up to two 11 x 20 cm stickers), Mitsui Garden Hotel Fukuoka Gion (restrictions removed), Miyako Hotel Hakata (fashion tattoos with 200 yen sticker, irezumi refused): no change.
+
+**Changed**
+- Anshin Oyado Ogikubo: friendly/dated -> sticker/official. The official house rules require the hotel's cover sticker (100 yen) for guests with tattoos or body art; the notes say to confirm bath details with the property.
+
+**Added**
+- Candeo Hotels Osaka Namba (friendly), Candeo Hotels Kyoto Karasuma Rokkaku (friendly), Hotel Intergate Osaka Umeda (sticker), Vessel Hotel Campana Kyoto Gojo (sticker).
+- FAQ on cover sticker prices and size limits.
+- No Yokohama/Tokyo/Hakuba stay added: nothing verifiable found.
+
+**Sources**
+- https://www.candeohotels.com/en/osaka-namba/skyspa/
+- https://candeohotels.com/en/kyoto-rokkaku/skyspa
+- https://www.intergatehotels.jp/osaka-umeda/en/bath/
+- https://vessel-hotel.jp/en/campana/kyoto/bath
+- https://www.anshin-oyado.jp/topics/agreement/?id=id01
+- https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/
+- https://www.candeohotels.com/en/osaka-tower/skyspa/
+- https://kurama-spa.com/
+- https://manyo.co.jp/mm21/tatoo_manyo/
+- https://www.gardenhotels.co.jp/fukuoka-gion/bath/
+- https://www.miyakohotels.ne.jp/hakata/spa/
+
 ## 2026-12-15
 
 **Verified** (review dates updated)
