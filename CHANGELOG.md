@@ -10,10 +10,17 @@
 
 **Added**
 - Candeo Hotels Osaka Namba (friendly), Candeo Hotels Kyoto Karasuma Rokkaku (friendly), Hotel Intergate Osaka Umeda (sticker), Vessel Hotel Campana Kyoto Gojo (sticker).
+- Follow-up pass same day: Vessel Hotel Campana Susukino (sticker), Onyado Nono Asakusa (sticker), Onsen Ryokan Yuen Sapporo (sticker).
+- Restrictive list: Rainbow Shin-Koiwa, Sapporo Granbell Hotel.
 - FAQ on cover sticker prices and size limits.
 - No Yokohama/Tokyo/Hakuba stay added: nothing verifiable found.
 
 **Sources**
+- https://vessel-hotel.jp/en/campana/susukino/bath
+- https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/spa/
+- https://www.uds-hotels.com/yuen/sapporo/qa/
+- https://hpdsp.jp/rainbow-sinkoiwa/en
+- https://www.granbellhotel.jp/sapporoby/pdf/spa_manner.pdf
 - https://www.candeohotels.com/en/osaka-namba/skyspa/
 - https://candeohotels.com/en/kyoto-rokkaku/skyspa
 - https://www.intergatehotels.jp/osaka-umeda/en/bath/

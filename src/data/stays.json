@@ -409,5 +409,65 @@
     "policyLabel": "Vessel Hotel official bath page",
     "confidence": "official",
     "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "vessel-hotel-campana-susukino",
+    "name": "Vessel Hotel Campana Susukino",
+    "city": "sapporo",
+    "area": "Susukino",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$",
+    "features": [
+      "public-bath",
+      "sauna"
+    ],
+    "notes": "Public bath with a dry sauna and cold-water bath, a few minutes' walk from Susukino Station. The official page says tattoos are allowed only if they can be hidden with two 8 x 10 cm cover stickers from the front desk.",
+    "officialUrl": "https://vessel-hotel.jp/en/campana/susukino/",
+    "policyUrl": "https://vessel-hotel.jp/en/campana/susukino/bath",
+    "policyLabel": "Vessel Hotel official bath page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "dormy-inn-nono-asakusa",
+    "name": "Onyado Nono Asakusa",
+    "city": "tokyo",
+    "area": "Asakusa",
+    "type": "hotel",
+    "tier": "sticker",
+    "priceBand": "$$",
+    "features": [
+      "onsen",
+      "public-bath",
+      "sauna"
+    ],
+    "notes": "Natural hot spring bath with two semi-open-air pot baths and a sauna. The official page says tattoos are generally refused, but guests whose tattoos fit under an 8 x 10 cm cover sticker may bathe. The page says stickers are provided at some facilities, so confirm at the front desk before relying on it.",
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/",
+    "policyUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/spa/",
+    "policyLabel": "Dormy Hotels official bath page (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "yuen-sapporo",
+    "name": "Onsen Ryokan Yuen Sapporo",
+    "city": "sapporo",
+    "area": "Central Sapporo",
+    "type": "resort",
+    "tier": "sticker",
+    "priceBand": "$$$",
+    "features": [
+      "onsen",
+      "open-air",
+      "public-bath",
+      "sauna"
+    ],
+    "notes": "Large bath for overnight guests only, using hot spring water from Noboribetsu Karurusu, with a half-open-air bath and sauna. The official Q&A says guests whose tattoos can be hidden by stickers may use it; stickers cost 250 yen each (15 x 10 cm) at the front desk.",
+    "officialUrl": "https://www.uds-hotels.com/yuen/sapporo/",
+    "policyUrl": "https://www.uds-hotels.com/yuen/sapporo/qa/",
+    "policyLabel": "Yuen Sapporo official Q&A (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-22"
   }
 ]
