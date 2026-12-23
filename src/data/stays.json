@@ -179,24 +179,6 @@
     }
   },
   {
-    "id": "hotel-24sweets-hakuba",
-    "name": "HOTEL 24sweets HAKUBA",
-    "city": "hakuba",
-    "area": "Hakuba",
-    "type": "hotel",
-    "tier": "friendly",
-    "priceBand": "$$",
-    "features": [
-      "onsen"
-    ],
-    "notes": "Onsen fed by Hakuba Happo Onsen water. A listing states guests with tattoos can use the onsen without restriction.",
-    "officialUrl": null,
-    "policyUrl": "https://japanese-onsen.com/fil/ryokans/hotel-24-sweets-hakuba/",
-    "policyLabel": "Japanese-onsen.com listing",
-    "confidence": "reported",
-    "lastReviewed": "2026-12-15"
-  },
-  {
     "id": "noboribetsu-grand-hotel",
     "name": "Noboribetsu Grand Hotel",
     "city": "sapporo",
@@ -525,5 +507,49 @@
     "policyLabel": "Hotel Terrace official bath page (Japanese)",
     "confidence": "official",
     "lastReviewed": "2026-12-22"
+  },
+  {
+    "id": "shirouma-so-hakuba",
+    "name": "Shirouma-so",
+    "city": "hakuba",
+    "area": "Happo, Hakuba",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "onsen",
+      "public-bath",
+      "private-bath"
+    ],
+    "notes": "Family-run ryokan in Happo whose English website labels its natural hot spring bath \"Tattoo Friendly\". Guests bathe without swimwear, 6:00-9:00 and 15:00-23:00. The bath can also be reserved privately for one hour between 11:00 and 15:00.",
+    "officialUrl": "https://shiroumaso.com/english/",
+    "policyUrl": "https://shiroumaso.com/english/spring.php",
+    "policyLabel": "Shirouma-so official onsen page",
+    "confidence": "official",
+    "lastReviewed": "2026-12-23",
+    "fit": {
+      "couple": {
+        "note": "Bath can be reserved privately, 11:00-15:00",
+        "sourceUrl": "https://shiroumaso.com/english/spring.php"
+      }
+    }
+  },
+  {
+    "id": "kaneyoshi-ryokan-osaka",
+    "name": "Kaneyoshi Ryokan",
+    "city": "osaka",
+    "area": "Dotonbori / Nipponbashi",
+    "type": "hotel",
+    "tier": "friendly",
+    "priceBand": "$$",
+    "features": [
+      "public-bath"
+    ],
+    "notes": "Traditional ryokan by the Dotonbori river, 3 minutes from Nipponbashi Station. Its official FAQ says guests with tattoos can use the shared bath, and asks for understanding that some other guests may feel uneasy. Closed 10-25 February 2027.",
+    "officialUrl": "https://kaneyosi.jp/",
+    "policyUrl": "https://kaneyosi.jp/faq/",
+    "policyLabel": "Kaneyoshi Ryokan official FAQ (Japanese)",
+    "confidence": "official",
+    "lastReviewed": "2026-12-23"
   }
 ]

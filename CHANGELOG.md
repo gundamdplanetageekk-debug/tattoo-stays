@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 (correction)
+- HOTEL 24sweets HAKUBA: moved from "Tattoos welcome" to the double-check list. Booking listings warn that tattooed guests may not be allowed in the public bath, which contradicts the directory we relied on. Do not restore without a statement from the hotel.
+- Added Shirouma-so (Hakuba) and Kaneyoshi Ryokan (Osaka), both "Tattoos welcome" from their official sites.
+
 ## 2026-12-22 (second follow-up)
 
 **Verified**: Global cabin Yokohama Chinatown (private bath only), Mitsui Garden Hotel Sapporo (welcome), Candeo Tokyo Roppongi (welcome): no change.
