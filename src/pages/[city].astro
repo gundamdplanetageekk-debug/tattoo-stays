@@ -6,6 +6,7 @@ import StayList from '../components/StayList.astro';
 import meta from '../data/meta.json';
 import cities from '../data/cities.json';
 import allStays from '../data/stays.json';
+import guides from '../data/guides.json';
 import restrictive from '../data/restrictive.json';
 import type { Stay } from '../utils/types';
 
@@ -18,7 +19,30 @@ const nameForRestrictive: Record<string, string> = { tokyo: 'Tokyo', osaka: 'Osa
 const avoid = restrictive.filter((r) => r.city === nameForRestrictive[city.id]);
 const path = `/${city.id}/`;
 const description = `${city.blurb} ${stays.length} stay${stays.length === 1 ? '' : 's'} listed with their tattoo policy and source.`;
+// Everything below is counted from stays.json, so it stays true after each weekly update.
+const tierInfo = meta.tiers as Record<string, { label: string; short: string; description: string }>;
+const typeName: Record<string, string> = { capsule: 'Capsule hotel', hotel: 'Hotel', hostel: 'Hostel', ryokan: 'Ryokan', sauna: 'Sauna' };
+const byTier = (id: string) => stays.filter((s) => s.tier === id);
+const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+const parts = [
+  ['friendly', 'let you use the main bath with tattoos uncovered'],
+  ['sticker', 'ask you to cover tattoos with a sticker'],
+  ['private', 'have a private bath you can use'],
+  ['nearby', 'have no suitable bath themselves but are close to a friendly one'],
+].map(([id, text]) => [byTier(id).length, text] as [number, string]).filter(([n]) => n > 0);
+const short = city.name.split(' and ')[0];
+const summary = `Of the ${stays.length} ${stays.length === 1 ? 'place' : 'places'} we list in ${city.name}, ${list(parts.map(([n, text]) => `${n} ${n === 1 ? text.replace(/^let /, 'lets ').replace(/^ask /, 'asks ').replace(/^have /, 'has ').replace('themselves but are', 'itself but is') : text}`))}.`;
+const official = stays.filter((s) => s.confidence === 'official').length;
+const baths: Record<string, [string, string]> = { tokyo: ['tokyo', 'Tokyo'], osaka: ['osaka', 'Osaka'], kyoto: ['kyoto', 'Kyoto'], sapporo: ['hokkaido', 'Sapporo and Noboribetsu'], hakuba: ['hakuba', 'Hakuba and Nozawa Onsen'] };
+const bath = baths[city.id];
+const friendly = byTier('friendly'); const sticker = byTier('sticker'); const priv = byTier('private');
+const faq = stays.length ? [
+  { q: `Which hotels in ${short} allow tattoos in the bath?`, a: friendly.length ? `On our list, ${list(friendly.map((s) => s.name))} ${friendly.length === 1 ? 'is' : 'are'} reported to allow uncovered tattoos.${sticker.length ? ` ${list(sticker.map((s) => s.name))} ${sticker.length === 1 ? 'allows' : 'allow'} tattoos covered with a sticker.` : ''} Confirm with the property before you book.` : `We have not confirmed one that allows uncovered tattoos in the main bath. ${sticker.length ? `${list(sticker.map((s) => s.name))} ${sticker.length === 1 ? 'allows' : 'allow'} tattoos covered with a sticker.` : ''}${priv.length ? ` ${list(priv.map((s) => s.name))} ${priv.length === 1 ? 'has' : 'have'} a private bath.` : ''}` },
+  { q: `Can I stay at a hotel in ${short} if I have tattoos?`, a: `Tattoo rules at hotels here are mostly about shared baths and saunas, not about staying in a room. If you do not plan to use the public bath, you have far more choice. Check the policy of the property you want.` },
+] : [];
+const others = cities.filter((c) => c.id !== city.id && (allStays as Stay[]).some((s) => s.city === c.id));
 const jsonLd = [
+  ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: meta.shortName, item: meta.siteUrl + '/' },
     { '@type': 'ListItem', position: 2, name: city.name, item: meta.siteUrl + path } ] },
@@ -36,6 +60,19 @@ const jsonLd = [
       <p class="mt-3 max-w-2xl rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm">{meta.disclaimer}</p>
       <a class="mt-4 inline-block text-sm font-semibold text-kaki underline underline-offset-4" href={`/?city=${city.id}#finder`}>Filter these stays by policy, price and facilities →</a>
     </section>
+    {stays.length > 0 && (
+      <section aria-labelledby="glance-h">
+        <h2 id="glance-h" class="text-xl font-bold">{city.name} at a glance</h2>
+        <p class="mt-2 max-w-2xl text-ink/80">{summary} {official > 0 && `The policy comes from the property's own website for ${official === stays.length ? 'all' : official} of them.`}</p>
+        <div class="mt-4 overflow-x-auto rounded-xl border border-black/10 bg-white">
+          <table class="w-full min-w-[34rem] text-left text-sm">
+            <thead class="bg-ink/5"><tr><th class="p-3">Place</th><th class="p-3">Area</th><th class="p-3">Tattoo policy</th><th class="p-3">Price</th><th class="p-3">Checked</th></tr></thead>
+            <tbody>{stays.map((s) => <tr class="border-t border-black/10 align-top"><td class="p-3"><a class="font-semibold underline underline-offset-2" href={`#${s.id}`}>{s.name}</a><br /><span class="text-ink/60">{typeName[s.type] ?? s.type}</span></td><td class="p-3">{s.area}</td><td class="p-3">{tierInfo[s.tier].label}</td><td class="p-3">{s.priceBand}</td><td class="whitespace-nowrap p-3">{s.lastReviewed}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </section>
+    )}
+    {stays.length > 0 && <h2 class="text-xl font-bold">Each place in detail</h2>}
     {stays.length > 0 ? <StayList stays={stays} /> : (
       <p class="rounded-xl border border-dashed border-black/20 p-6 text-ink/70">{meta.ui.noResults}</p>
     )}
@@ -47,6 +84,25 @@ const jsonLd = [
         </ul>
       </section>
     )}
+    {bath && (
+      <section>
+        <h2 class="text-xl font-bold">If your hotel's bath says no</h2>
+        <p class="mt-2 max-w-2xl text-ink/80">Book the room you like and bathe somewhere else. Our sister site lists <a class="underline underline-offset-2" href={`https://onsen.japantravellabs.com/${bath[0]}/`}>tattoo-friendly baths in {bath[1]}</a>, including private ones.</p>
+      </section>
+    )}
+    {faq.length > 0 && (
+      <section>
+        <h2 class="text-xl font-bold">Common questions</h2>
+        <div class="mt-3 max-w-2xl space-y-4">{faq.map((f) => <div><h3 class="font-semibold">{f.q}</h3><p class="mt-1 text-ink/80">{f.a}</p></div>)}</div>
+      </section>
+    )}
+    <section>
+      <h2 class="text-xl font-bold">Other cities and guides</h2>
+      <ul class="mt-3 flex flex-wrap gap-2 text-sm">
+        {others.map((c) => <li><a class="inline-block rounded-full border border-black/15 bg-white px-3 py-1.5 hover:bg-black/5" href={`/${c.id}/`}>{c.name}</a></li>)}
+        {guides.map((g) => <li><a class="inline-block rounded-full border border-kaki/40 bg-white px-3 py-1.5 text-kaki hover:bg-black/5" href={`/guides/${g.slug}/`}>{g.h1}</a></li>)}
+      </ul>
+    </section>
     <p class="text-sm"><a class="underline underline-offset-4" href="/guides/ask-hotel-about-tattoos/">Not sure? Ask the hotel with our English and Japanese template →</a></p>
   </main>
   <Footer />
