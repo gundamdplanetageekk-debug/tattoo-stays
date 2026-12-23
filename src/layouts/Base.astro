@@ -1,9 +1,16 @@
 ---
 import '../styles/global.css';
+import { existsSync } from 'node:fs';
 import meta from '../data/meta.json';
 interface Props { title?: string; description?: string; path?: string; jsonLd?: object[]; noindex?: boolean }
 const { title = meta.siteName, description = meta.description, path = '/', jsonLd = [], noindex = false } = Astro.props;
 const canonical = new URL(path, meta.siteUrl).toString();
+// Share image: public/og/<city>.jpg when it exists, otherwise the general one.
+const key = path.split('/')[1] || 'default';
+const ogImage = `${meta.siteUrl}/og/${existsSync(`public/og/${key}.jpg`) ? key : 'default'}.jpg`;
+// Search results cut long titles, so the site name is dropped when the title would not fit.
+const suffix = ` | ${meta.shortName}`;
+const pageTitle = title.length > 62 && title.endsWith(suffix) ? title.slice(0, -suffix.length) : title;
 ---
 <!doctype html>
 <html lang="en">
@@ -13,16 +20,19 @@ const canonical = new URL(path, meta.siteUrl).toString();
     <meta name="p:domain_verify" content="0b0e863b06a58cd6ec56631e818a3e24"/>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5430601809748856" crossorigin="anonymous"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
   </head>
   <body class="min-h-screen antialiased">
