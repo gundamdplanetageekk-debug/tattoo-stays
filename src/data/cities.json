@@ -4,48 +4,83 @@
     "name": "Tokyo",
     "blurb": "Huge choice of tattoo-friendly sento, and capsule hotels with a clear policy.",
     "badge": null,
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Tokyo"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Tokyo",
+    "advice": [
+      "The simplest answer on this list is Candeo Hotels Tokyo Roppongi. Its SkySpa page says the restrictions on tattoos were removed in May 2023, so there is no size to measure and nothing to stick on.",
+      "Do not assume the whole chain works the same way. At Candeo's Shimbashi hotel the spa page still asks for cover stickers, while a 2024 notice on the same site says the restriction was lifted. If you book Shimbashi, get the answer in writing first.",
+      "Onyado Nono Asakusa has the natural hot spring, but the tattoo has to fit under one 8 × 10 cm sticker. For anything larger, treat it as a hotel without a bath and use a neighbourhood sento instead. Hotel Cen is on the list for that reason: it is a base near Mannen-yu, not a spa hotel."
+    ]
   },
   {
     "id": "osaka",
     "name": "Osaka",
     "blurb": "Many hotels with rooftop spa baths; check each — some capsule saunas refuse tattoos.",
     "badge": null,
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Osaka"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Osaka",
+    "advice": [
+      "Osaka is the easiest city here for large tattoos. Two Candeo hotels, Namba and The Tower, say tattooed guests are welcome in their rooftop SkySpa. The third, Shinsaibashi, asks you to cover up, with covers from the front desk. They are easy to mix up on a booking site, so check the full name before you pay.",
+      "For a more traditional stay, Kaneyoshi Ryokan near Dotonbori allows tattoos in its shared bath. Its FAQ also asks for understanding that some guests may feel uneasy, so a quiet hour is a considerate choice. Check its closing dates in February before you book.",
+      "In Umeda, Hotel Intergate accepts tattoos hidden by two 10 × 15 cm stickers. That is generous by Japanese standards, enough for most forearm or calf pieces but not for a sleeve."
+    ]
   },
   {
     "id": "kyoto",
     "name": "Kyoto",
     "blurb": "Neighborhood sento culture, a mountain onsen that welcomes ink, and stays near friendly baths.",
     "badge": null,
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Kyoto"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Kyoto",
+    "advice": [
+      "You have two good routes in Kyoto. In the centre, Candeo Hotels Kyoto Karasuma Rokkaku welcomes tattooed guests in its bath and sauna, so you can finish a day of temples without leaving the building.",
+      "For hot spring water in the mountains, Kurama Onsen states that guests with tattoos may use it. It takes day visitors as well as staying guests, which makes it a day trip from any hotel in the city. It has only five guest rooms, so do not count on staying.",
+      "The other two suit narrower needs. Vessel Hotel Campana Gojo works if two 8 × 10 cm stickers hide everything. KABIN Kyoto is a capsule stay whose own guide points guests to Umeyu, a sento that accepts tattoos nearby."
+    ]
   },
   {
     "id": "yokohama",
     "name": "Yokohama",
     "blurb": "Spa complexes with sticker rules and hotels with private baths.",
     "badge": "GREEN×EXPO 2027",
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Yokohama"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Yokohama",
+    "advice": [
+      "Every option we list in Yokohama has a condition, so match the place to your tattoo. If two stickers of 11 × 20 cm can hide it, Manyo Club in Minato Mirai offers the most: hot spring baths, saunas and open-air bathing. Declare the tattoo at reception, because its notice says that guests who do not must leave.",
+      "If your tattoos are larger than that, choose global cabin Yokohama Chinatown. Its shared baths are closed to tattooed guests, but the private bath on B1F is open to you. Reserve it at the front desk when you check in.",
+      "Hotel Terrace Yokohama Sakuragicho allows a single 8 × 10 cm sticker and expects you to bring it. Buy one before you arrive. If nothing here fits, Tokyo is a short train ride away and has a hotel spa with no tattoo restriction."
+    ]
   },
   {
     "id": "hakuba",
     "name": "Hakuba / Nagano",
     "blurb": "Ski-town stays — private onsen is the safe route in most lodges.",
     "badge": "Ski season",
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Hakuba and Nagano"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Hakuba and Nagano",
+    "advice": [
+      "After a ski day the question is usually whether you can use the hotel's onsen. At Shirouma-so in Happo you can: its English site labels the bath \"Tattoo Friendly\". The bath can also be reserved for one hour in the middle of the day.",
+      "Sierra Resort Hotel is the reverse. Tattoos are fine in its private onsen rooms but not in the public onsen, according to a local private-onsen guide. That suits couples and families who want a private bath anyway, but ask the hotel to confirm the rule and the price.",
+      "Staying in a lodge with no answer about tattoos? Hakuba also has day-use baths. Our onsen site lists the ones in the valley and in Nozawa Onsen with their policies."
+    ]
   },
   {
     "id": "fukuoka",
     "name": "Fukuoka",
     "blurb": "Many hotel large baths ban tattoos. We list only confirmed stays — check back weekly.",
     "badge": null,
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Fukuoka"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Fukuoka",
+    "advice": [
+      "Two Mitsui Garden hotels make Fukuoka simple. Both Gion and Nakasu say on their bath pages that they have removed the restriction on tattoos. Pick Gion if you want an open-air bath and a steam sauna, or Nakasu for the view and a two-minute walk to the subway.",
+      "Candeo Hotels Fukuoka Tenjin asks for its own cover stickers and has no day bathing, so it only makes sense if you are staying the night.",
+      "Be careful with Miyako Hotel Hakata beside the station. A sticker is accepted for small fashion tattoos, but the page turns away people with irezumi, the traditional Japanese style. If your work is Japanese in style, choose one of the Mitsui Garden hotels instead."
+    ]
   },
   {
     "id": "sapporo",
     "name": "Sapporo / Hokkaido",
     "blurb": "Susukino capsule hotels often refuse tattoos; central Sapporo and Noboribetsu have some options, a few with cover stickers.",
     "badge": null,
-    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Sapporo and Hokkaido"
+    "title": "Tattoo-Friendly Hotels, Saunas & Onsen Stays in Sapporo and Hokkaido",
+    "advice": [
+      "For no conditions at all, choose Mitsui Garden Hotel Sapporo, which says it has removed its tattoo restriction. Its large bath is free and only for guests staying overnight.",
+      "If a sticker can hide your tattoo, you have more character to choose from. Onsen Ryokan Yuen Sapporo brings hot spring water into the city centre and sells 10 × 15 cm stickers at the desk. Vessel Hotel Campana puts you in the middle of Susukino, with a limit of two 8 × 10 cm stickers.",
+      "Think twice about the onsen towns if your tattoos are large. In Noboribetsu, we list one hotel that accepts covered tattoos, and that comes from a directory rather than the hotel. In Jozankei, all three hotels we checked publish a refusal, listed further down this page."
+    ]
   }
 ]

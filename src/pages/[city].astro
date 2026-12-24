@@ -72,6 +72,12 @@ const jsonLd = [
         </div>
       </section>
     )}
+    {stays.length > 0 && (
+      <section>
+        <h2 class="text-xl font-bold">Which one to choose</h2>
+        <div class="mt-2 max-w-2xl space-y-3 leading-relaxed">{city.advice.map((p) => <p>{p}</p>)}</div>
+      </section>
+    )}
     {stays.length > 0 && <h2 class="text-xl font-bold">Each place in detail</h2>}
     {stays.length > 0 ? <StayList stays={stays} /> : (
       <p class="rounded-xl border border-dashed border-black/20 p-6 text-ink/70">{meta.ui.noResults}</p>

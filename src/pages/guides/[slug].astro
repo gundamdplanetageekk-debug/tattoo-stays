@@ -9,9 +9,10 @@ import guides from '../../data/guides.json';
 export function getStaticPaths() {
   return guides.map((g) => ({ params: { slug: g.slug }, props: { guide: g } }));
 }
-interface Section { h2: string; paragraphs: string[]; template?: string; source?: { label: string; url: string } }
+type Cell = string | { text: string; url: string };
+interface Section { h2: string; paragraphs: string[]; table?: { head: string[]; rows: Cell[][] }; template?: string; source?: { label: string; url: string } }
 const { guide } = Astro.props;
-const sections: Section[] = guide.sections;
+const sections = guide.sections as Section[];
 const path = `/guides/${guide.slug}/`;
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: guide.h1, description: guide.meta, mainEntityOfPage: meta.siteUrl + path,
@@ -35,6 +36,14 @@ const jsonLd = [
       <section>
         <h2 class="text-xl font-bold">{s.h2}</h2>
         {s.paragraphs.map((p) => <p class="mt-2 leading-relaxed">{p}</p>)}
+        {s.table && (
+          <div class="mt-4 overflow-x-auto rounded-xl border border-black/10 bg-white">
+            <table class="w-full min-w-[34rem] text-left text-sm">
+              <thead class="bg-black/5"><tr>{s.table.head.map((h) => <th class="p-3 font-bold">{h}</th>)}</tr></thead>
+              <tbody>{s.table.rows.map((r) => <tr class="border-t border-black/10 align-top">{r.map((c) => <td class="p-3">{typeof c === 'string' ? (c || '–') : <a class="underline" href={c.url} target="_blank" rel="noopener noreferrer">{c.text}</a>}</td>)}</tr>)}</tbody>
+            </table>
+          </div>
+        )}
         {s.source && <p class="mt-2 text-sm"><a class="underline" href={s.source.url} target="_blank" rel="noopener noreferrer">{s.source.label}</a></p>}
         {s.template && <pre class="mt-3 whitespace-pre-wrap rounded-xl bg-ink p-4 text-sm text-white">{s.template}</pre>}
       </section>

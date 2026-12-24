@@ -48,99 +48,312 @@
   },
   {
     "slug": "tattoo-cover-sticker-rules",
-    "title": "Tattoo Cover Sticker Rules at Japanese Hotel Baths and Spas",
-    "h1": "Tattoo cover sticker rules compared: sizes, cost and who provides them",
-    "meta": "How three Japanese baths in Yokohama, Osaka and Fukuoka handle covered tattoos: sticker size limits, cost and where to get them, from their official pages.",
-    "lead": "\"Cover it with a sticker\" means different things at different places. These three rules come from each facility's own page, checked on December 8, 2026. Confirm before you go.",
+    "title": "Tattoo Cover Sticker Rules: 13 Japanese Hotels and Spas Compared",
+    "h1": "Tattoo cover stickers in Japan: 13 hotel and spa rules compared",
+    "meta": "Sticker size, how many you may use, who provides them and what they cost at 13 Japanese hotel baths and spas, with a link to each policy.",
+    "lead": "\"Cover it with a sticker\" can mean two large patches at one hotel and a single small one at the next. We collected the rules of 13 places that allow covered tattoos and put the limits side by side. Hotel pages last reviewed on 22 December 2026. The two entries marked with an asterisk are less certain, for the reason given in the row.",
     "sections": [
       {
-        "h2": "Manyo Club Yokohama Minato Mirai",
+        "h2": "The limits, largest first",
         "paragraphs": [
-          "Up to two of the facility's designated cover stickers, each no larger than 11 x 20 cm. If the stickers cannot hide everything, the exception does not apply.",
-          "Tell staff when you arrive: the notice says guests who enter without doing so must leave. Stickers stay on throughout your visit, not only in the bath."
+          "\"Total area\" is the most skin you can hide if you use every sticker allowed. A blank means the policy page does not say."
+        ],
+        "table": {
+          "head": [
+            "Place",
+            "Size of each sticker",
+            "How many",
+            "Total area",
+            "Where from and cost"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Manyo Club, Yokohama",
+                "url": "https://manyo.co.jp/mm21/tatoo_manyo/"
+              },
+              "11 × 20 cm",
+              "2",
+              "440 cm²",
+              "The facility's own designated stickers"
+            ],
+            [
+              {
+                "text": "Hotel Intergate Osaka Umeda",
+                "url": "https://www.intergatehotels.jp/osaka-umeda/en/bath/"
+              },
+              "10 × 15 cm",
+              "2",
+              "300 cm²",
+              "Front desk"
+            ],
+            [
+              {
+                "text": "APA Hotel Sapporo Odori-Ekimae-Minami*",
+                "url": "https://www.jalan.net/yad314923/qa/0006167746.html"
+              },
+              "10 × 12 cm",
+              "2 per person per night",
+              "240 cm²",
+              "Front desk, free. From the hotel's answer on a booking site in April 2025"
+            ],
+            [
+              {
+                "text": "Vessel Hotel Campana Kyoto Gojo",
+                "url": "https://vessel-hotel.jp/en/campana/kyoto/bath"
+              },
+              "8 × 10 cm",
+              "2",
+              "160 cm²",
+              "Front desk"
+            ],
+            [
+              {
+                "text": "Vessel Hotel Campana Susukino, Sapporo",
+                "url": "https://vessel-hotel.jp/en/campana/susukino/bath"
+              },
+              "8 × 10 cm",
+              "2",
+              "160 cm²",
+              "Front desk"
+            ],
+            [
+              {
+                "text": "Onyado Nono Asakusa, Tokyo",
+                "url": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/spa/"
+              },
+              "8 × 10 cm",
+              "1",
+              "80 cm²",
+              "Provided at some of the group's hotels, so ask first"
+            ],
+            [
+              {
+                "text": "Hotel Terrace Yokohama Sakuragicho",
+                "url": "https://breezbay-group.com/terrace/bath/"
+              },
+              "8 × 10 cm",
+              "1",
+              "80 cm²",
+              "Bring your own"
+            ],
+            [
+              {
+                "text": "Onsen Ryokan Yuen Sapporo",
+                "url": "https://www.uds-hotels.com/yuen/sapporo/qa/"
+              },
+              "10 × 15 cm",
+              "",
+              "",
+              "Front desk, ¥250 each"
+            ],
+            [
+              {
+                "text": "Miyako Hotel Hakata, Fukuoka",
+                "url": "https://www.miyakohotels.ne.jp/hakata/spa/"
+              },
+              "",
+              "",
+              "",
+              "¥200 each. Fashion tattoos only: people with irezumi cannot enter"
+            ],
+            [
+              {
+                "text": "Anshin Oyado Tokyo Woman Ogikubo",
+                "url": "https://www.anshin-oyado.jp/topics/agreement/?id=id01"
+              },
+              "",
+              "",
+              "",
+              "¥100 each"
+            ],
+            [
+              {
+                "text": "Candeo Hotels Osaka Shinsaibashi",
+                "url": "https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/"
+              },
+              "",
+              "",
+              "",
+              "Front desk"
+            ],
+            [
+              {
+                "text": "Candeo Hotels Fukuoka Tenjin",
+                "url": "https://www.candeohotels.com/ja/fukuoka-tenjin/skyspa/"
+              },
+              "",
+              "",
+              "",
+              "The hotel's own cover stickers"
+            ],
+            [
+              {
+                "text": "Candeo Hotels Tokyo Shimbashi*",
+                "url": "https://www.candeohotels.com/ja/tokyo-shimbashi/skyspa/"
+              },
+              "",
+              "",
+              "",
+              "Two pages on its site disagree, so plan to cover and ask"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "What the comparison shows",
+        "paragraphs": [
+          "8 × 10 cm is the size to plan around. It is the most common limit in this list, and it is about the size of a playing card with a small border around it. If your tattoo fits under one patch that size, it is within every published size limit in the table.",
+          "The gap between the strictest and the most generous rule is more than five times: 80 cm² at the one-sticker hotels against 440 cm² at Manyo Club. The same forearm piece can be fine in one city and refused in the next, so check the hotel, not the country.",
+          "Total area is not the whole story. Two stickers cover two small tattoos, or one long narrow one if they may be placed edge to edge. None of the pages we read says whether stickers may overlap or be joined. Ask if you need that."
+        ]
+      },
+      {
+        "h2": "Will yours fit? Measure before you book",
+        "paragraphs": [
+          "Measure the longest and widest points of the tattoo, not the design's centre. Add at least 5 mm on every side, because a sticker needs bare skin to hold on to.",
+          "Compare that with the sticker, and try it with paper cut to size. An 8 × 10 cm patch hides a tattoo of roughly 7 × 9 cm. A 10 × 15 cm patch, the size of a postcard, hides roughly 9 × 14 cm.",
+          "Curved places such as an ankle, wrist or shoulder are harder than the numbers suggest. The patch can lift at the edges when you bend."
+        ]
+      },
+      {
+        "h2": "Small print that catches people out",
+        "paragraphs": [
+          "Tell staff first. Manyo Club's notice says guests who enter without declaring a tattoo must leave, and its stickers have to stay on for the whole visit, not only in the bath.",
+          "Some rules separate fashion tattoos from irezumi, the traditional Japanese style. Miyako Hotel Hakata accepts the first with a sticker and refuses the second.",
+          "A sticker does not always buy a day visit. Candeo Hotels Fukuoka Tenjin has no day bathing at all, with or without one.",
+          "Do not assume that your own patches count. Manyo Club asks for its designated stickers, while Hotel Terrace Yokohama Sakuragicho expects you to bring yours."
         ],
         "source": {
-          "label": "Official notice (Japanese)",
+          "label": "Manyo Club's tattoo notice (Japanese)",
           "url": "https://manyo.co.jp/mm21/tatoo_manyo/"
         }
       },
       {
-        "h2": "CANDEO Hotels Osaka Shinsaibashi (SkySpa)",
+        "h2": "If your tattoo is too big",
         "paragraphs": [
-          "Guests are asked to cover any tattoos before entering the baths, and covers are provided at the front desk. The page does not state a size limit or a price."
-        ],
-        "source": {
-          "label": "Official SkySpa page",
-          "url": "https://www.candeohotels.com/en/osaka-shinsaibashi/skyspa/"
-        }
-      },
-      {
-        "h2": "Miyako Hotel Hakata (SPA lucida, Fukuoka)",
-        "paragraphs": [
-          "Fashion tattoos only, and only if a cover sticker can hide them. Stickers cost 200 yen each. The page says people with irezumi (traditional Japanese tattoos) cannot enter."
-        ],
-        "source": {
-          "label": "Official spa page (Japanese)",
-          "url": "https://www.miyakohotels.ne.jp/hakata/spa/"
-        }
-      },
-      {
-        "h2": "Before you rely on a sticker",
-        "paragraphs": [
-          "Measure your tattoos and compare them with the limit. Ask whether your own patches are accepted or only the facility's. If your tattoos are large or numerous, choose a private bath or a room with its own bath."
+          "Skip the stickers. Choose a stay whose shared bath accepts tattoos uncovered, a room with its own bath, or a bath you can reserve privately. The finder on our home page filters by tattoo policy and by private bath."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Can I bring my own tattoo cover stickers?",
-        "a": "It depends on the property. Manyo Club's notice refers to its own designated stickers, so ask before assuming that yours will be accepted."
+        "q": "What size are tattoo cover stickers in Japan?",
+        "a": "The most common limit we found is 8 × 10 cm. Others allow 10 × 12, 10 × 15 or 11 × 20 cm. Some hotels accept one sticker, others two."
       },
       {
-        "q": "Does one sticker rule apply across Japan?",
-        "a": "No. Size limits, price and which tattoos qualify are set by each facility."
+        "q": "How much do tattoo cover stickers cost at a hotel?",
+        "a": "Where a price is published, it was 100 to 250 yen each. APA Hotel Sapporo Odori-Ekimae-Minami says it gives them free at the front desk."
+      },
+      {
+        "q": "Can I bring my own tattoo cover stickers?",
+        "a": "It depends on the property. Hotel Terrace Yokohama Sakuragicho requires you to bring your own, while Manyo Club refers to its own designated stickers. Ask before you travel."
       }
     ]
   },
   {
     "slug": "japanese-tattoo-signs",
-    "title": "Japanese Tattoo Signs at Onsen and Hotel Baths: Words to Recognise",
-    "h1": "Reading Japanese tattoo rules: the words to look for",
-    "meta": "What タトゥー, 刺青, 入れ墨, お断り and シール mean on bath signs and hotel pages in Japan, so you can spot a ban or a cover-sticker exception.",
-    "lead": "Many bath rules are written only in Japanese. A few words are enough to tell whether a sign or web page is about tattoos, and whether it refuses them or makes an exception.",
+    "title": "How to Read Japanese Tattoo Signs at Onsen and Hotels",
+    "h1": "How to read Japanese tattoo rules on signs and hotel pages",
+    "meta": "Eight sentences you will see on Japanese bath signs, what each one allows, where hotels hide their tattoo rules, and the シール trap that confuses translators.",
+    "lead": "English pages often leave the tattoo rule out, while the Japanese page spells it out. You do not need to read Japanese to find it. You need five words, eight common sentences and one warning about the word シール.",
     "sections": [
       {
-        "h2": "Words that mean tattoo",
+        "h2": "Find the rule on a Japanese page",
         "paragraphs": [
-          "タトゥー (tatū) is the loanword for tattoo.",
-          "刺青 and 入れ墨 (both usually read irezumi) also mean tattoo, and often appear next to タトゥー. Some facilities treat irezumi differently from small fashion tattoos, so read the full rule."
+          "Open the hotel's Japanese site and use your browser's page search. Try タトゥー first, then 刺青, then 入れ墨. All three mean tattoo, and a page may use only one of them.",
+          "If nothing turns up, the rule is usually on one of these pages: 大浴場 (large bath), 温泉 (hot spring), よくある質問 or Q&A (FAQ), 利用規則 or 館内利用規約 (house rules), and 宿泊約款 (accommodation terms). The house rules are the most overlooked. Anshin Oyado's sticker rule, for example, is in its terms of use."
         ]
       },
       {
-        "h2": "Words that mean no",
+        "h2": "Eight sentences and what they mean for you",
         "paragraphs": [
-          "お断り (okotowari) means entry or use is refused.",
-          "ご遠慮ください (goenryo kudasai) is a polite request to refrain. Treat it as a no, not as a suggestion."
+          "These are typical wordings, not quotes from one hotel."
+        ],
+        "table": {
+          "head": [
+            "Japanese",
+            "Meaning",
+            "Can you bathe?"
+          ],
+          "rows": [
+            [
+              "タトゥーのある方の入浴はお断りします",
+              "We refuse bathing by guests with tattoos",
+              "No"
+            ],
+            [
+              "刺青・タトゥーのある方はご遠慮ください",
+              "Guests with tattoos are asked to refrain",
+              "No. It is polite, but it is still a refusal"
+            ],
+            [
+              "大きさに関わらずお断りします",
+              "Refused regardless of size",
+              "No, even for a tiny one"
+            ],
+            [
+              "タトゥーシール・ボディペイントを含みます",
+              "This includes temporary tattoos and body paint",
+              "No, even if it washes off"
+            ],
+            [
+              "カバーシールで隠せる場合はご入浴いただけます",
+              "You may bathe if a cover sticker can hide it",
+              "Yes, if it fits the size limit"
+            ],
+            [
+              "フロントにてシールを販売しております",
+              "Stickers are sold at the front desk",
+              "Yes, if covered. Bring small change"
+            ],
+            [
+              "貸切風呂はご利用いただけます",
+              "You may use the private bath",
+              "Yes, in the private bath only"
+            ],
+            [
+              "タトゥーのある方もご入浴いただけます",
+              "Guests with tattoos may bathe too",
+              "Yes"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "The シール trap",
+        "paragraphs": [
+          "シール (shīru) means sticker, and it appears in two opposite rules. カバーシール is a cover sticker, which can get you in. タトゥーシール is a temporary tattoo, which can keep you out.",
+          "Machine translation often turns both into \"tattoo sticker\". When a translated page says tattoo stickers are not allowed, look at the original. If it says タトゥーシール, the ban is on temporary tattoos, and cover stickers may be a separate question."
         ]
       },
       {
-        "h2": "Words that signal an exception",
+        "h2": "Read to the end of the sentence",
         "paragraphs": [
-          "シール (shīru) means sticker, and カバーシール is a cover sticker. A phrase such as 隠せる場合 (only if it can be hidden) sets the condition.",
-          "貸切風呂 (kashikiri buro) is a reservable private bath. 客室風呂 or 部屋風呂 is a bath in your room."
+          "A rule often opens with a refusal and then makes an exception. Look for ただし or 但し (however), and for ～の場合は (in the case of). Sizes and numbers usually follow: 8cm×10cm, 2枚まで (up to two).",
+          "Two characters settle many short notices. 可 means permitted and 不可 means not permitted, so タトゥー可 is good news and タトゥー不可 is not.",
+          "刺青 and 入れ墨 are usually read irezumi. A few facilities use them for traditional Japanese work and タトゥー for small fashion tattoos, with a stricter rule for the first."
         ]
       },
       {
-        "h2": "Read the whole sentence",
+        "h2": "When the page and the sign disagree",
         "paragraphs": [
-          "A page can open with a refusal and add an exception afterwards, often starting with 但し or ただし (however). Sizes and the number of stickers usually follow. If you are unsure, send the hotel our message template and keep the reply."
+          "Go with the stricter one and ask. Pages go out of date, and the staff on duty decide. Our message template asks the question in English and Japanese, and a written reply is worth showing at the desk."
         ]
       }
     ],
     "faq": [
       {
         "q": "What does タトゥー可 mean?",
-        "a": "可 means permitted, so タトゥー可 indicates tattoos are allowed. 不可 means not permitted. Check for conditions such as sticker size."
+        "a": "可 means permitted, so タトゥー可 says tattoos are allowed. 不可 means not permitted. Check for conditions such as a sticker size."
+      },
+      {
+        "q": "What is the Japanese word for tattoo on onsen signs?",
+        "a": "タトゥー (tatū), 刺青 and 入れ墨 (both usually read irezumi). A sign may use any of them, or two together."
+      },
+      {
+        "q": "Does ご遠慮ください mean I can still go in?",
+        "a": "No. It is a polite form that literally asks you to refrain, and it is used as a refusal."
       }
     ]
   }
