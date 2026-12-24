@@ -7,25 +7,29 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: Check policy pages
         run: node scripts/update-stays.mjs
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Open PR if data changed
-        uses: peter-evans/create-pull-request@v7
-        with:
-          branch: auto/update-stays
-          title: 'Weekly tattoo-policy check'
-          commit-message: 'data: weekly tattoo-policy check'
-          body-path: reports/update-report.md
-          labels: data
+      # Saves the page fingerprints and the report. stays.json is never changed here: a person or the weekly Claude task
+      # reads reports/update-report.md, checks the property's page and edits the listing.
+      - name: Save fingerprints and report
+        run: |
+          cat reports/update-report.md >> "$GITHUB_STEP_SUMMARY" || true
+          git checkout -- src/data/stays.json
+          git add src/data/policy-state.json reports/update-report.md
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: weekly tattoo-policy check"
+          git pull --rebase origin main
+          git push origin HEAD:main

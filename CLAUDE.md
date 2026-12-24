@@ -9,3 +9,7 @@
 - Google AdSense パブリッシャーID: **ca-pub-5430601809748856**（公開情報。`src/layouts/Base.astro` の `<head>` に審査用スクリプト、`public/ads.txt` に ads.txt を設置済み）。広告枠の配置はオーナーの許可なしに増やさない。
 
 - 都市ページの「Which one to choose」は `src/data/cities.json` の `advice`（手書き）。`stays.json` で施設の追加・削除・ポリシー変更をしたら、`advice` と `guides.json` のシール比較表も合わせて直す。
+
+## 週1回の方針チェック（GitHub Action、月曜）
+- 結果は `reports/update-report.md` と `src/data/policy-state.json` に自動保存される（PRは作らない）。掲載データは変えない。
+- 週次の見直しでは、最初にこのレポートを読み、変化があった宿を公式ページで確認してから `stays.json` を直す。
