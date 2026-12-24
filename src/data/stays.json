@@ -191,12 +191,12 @@
       "sauna",
       "open-air"
     ],
-    "notes": "Onsen resort with open-air baths and saunas. A sauna directory says the large bath is open to guests whose tattoos are fully hidden by a designated cover sticker; we found no statement from the hotel, so confirm with the property. Noboribetsu is outside Sapporo city.",
+    "notes": "Onsen resort with open-air baths and saunas. A sauna directory says the large bath is open to guests whose tattoos are fully hidden by a designated cover sticker; the hotel's own website, including its FAQ, does not mention tattoos, so confirm with the property before you book. Noboribetsu is outside Sapporo city.",
     "officialUrl": "https://www.nobogura.co.jp/",
     "policyUrl": "https://samurai-sauna-magazine.com/ja/facilities/facility-1762148682356",
     "policyLabel": "Samurai Sauna Magazine facility page (Japanese)",
     "confidence": "dated",
-    "lastReviewed": "2026-12-15"
+    "lastReviewed": "2026-12-24"
   },
   {
     "id": "mitsui-garden-fukuoka-gion",
@@ -386,11 +386,11 @@
       "sauna"
     ],
     "notes": "Public bath with a sauna and cold-water bath. The official page says tattoos are allowed only if they can be hidden with two 8 x 10 cm cover stickers from the front desk; guests who are drunk cannot bathe.",
-    "officialUrl": "https://vessel-hotel.jp/en/campana/kyoto/",
-    "policyUrl": "https://vessel-hotel.jp/en/campana/kyoto/bath",
-    "policyLabel": "Vessel Hotel official bath page",
+    "officialUrl": "https://www.vessel-hotel.jp/campana/kyoto/",
+    "policyUrl": "https://www.vessel-hotel.jp/campana/kyoto/bath/",
+    "policyLabel": "Vessel Hotel official bath page (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-22"
+    "lastReviewed": "2026-12-24"
   },
   {
     "id": "vessel-hotel-campana-susukino",
@@ -405,11 +405,11 @@
       "sauna"
     ],
     "notes": "Public bath with a dry sauna and cold-water bath, a few minutes' walk from Susukino Station. The official page says tattoos are allowed only if they can be hidden with two 8 x 10 cm cover stickers from the front desk.",
-    "officialUrl": "https://vessel-hotel.jp/en/campana/susukino/",
-    "policyUrl": "https://vessel-hotel.jp/en/campana/susukino/bath",
-    "policyLabel": "Vessel Hotel official bath page",
+    "officialUrl": "https://www.vessel-hotel.jp/campana/susukino/",
+    "policyUrl": "https://www.vessel-hotel.jp/campana/susukino/bath/",
+    "policyLabel": "Vessel Hotel official bath page (Japanese)",
     "confidence": "official",
-    "lastReviewed": "2026-12-22"
+    "lastReviewed": "2026-12-24"
   },
   {
     "id": "dormy-inn-nono-asakusa",

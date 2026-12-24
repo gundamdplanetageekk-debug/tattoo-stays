@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 (policy link check)
+- Vessel Hotel Campana Kyoto Gojo and Susukino: the hotel removed its English pages. Links now go to the official Japanese bath pages; same rule (two 8 x 10 cm stickers).
+- Noboribetsu Grand Hotel: checked 45 pages of the hotel's own site, no tattoo statement. Kept as "dated", note updated.
+
 ## 2026-12-23 (correction)
 - HOTEL 24sweets HAKUBA: moved from "Tattoos welcome" to the double-check list. Booking listings warn that tattooed guests may not be allowed in the public bath, which contradicts the directory we relied on. Do not restore without a statement from the hotel.
 - Added Shirouma-so (Hakuba) and Kaneyoshi Ryokan (Osaka), both "Tattoos welcome" from their official sites.
