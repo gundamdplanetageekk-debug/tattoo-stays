@@ -5,9 +5,9 @@
     "mentions": 2
   },
   "hotel-cen-mannenyu": {
-    "fingerprint": "e3b0c44298fc1c14",
+    "fingerprint": "e01a70dd31cee64c",
     "checked": "2026-12-24",
-    "mentions": 0
+    "mentions": 12
   },
   "candeo-osaka-shinsaibashi": {
     "fingerprint": "2efcf56c3e434329",
@@ -121,6 +121,16 @@
   },
   "kaneyoshi-ryokan-osaka": {
     "fingerprint": "6eb64ca506e4d765",
+    "checked": "2026-12-24",
+    "mentions": 1
+  },
+  "vessel-hotel-campana-kyoto-gojo": {
+    "fingerprint": "7715fc348f86e933",
+    "checked": "2026-12-24",
+    "mentions": 1
+  },
+  "vessel-hotel-campana-susukino": {
+    "fingerprint": "5e55ee6c127065d6",
     "checked": "2026-12-24",
     "mentions": 1
   }
